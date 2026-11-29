@@ -2916,5 +2916,12 @@
     "homepage": "https://bloop.email/",
     "version": "1.7.60",
     "detected_at": "2026-11-28T14:45:10.522994015Z"
+  },
+  {
+    "token": "font-cal-sans-text-ui",
+    "name": "Cal Sans Text UI",
+    "homepage": "https://github.com/calcom/sans",
+    "version": "latest",
+    "detected_at": "2026-11-29T04:38:36.955107415Z"
   }
 ]

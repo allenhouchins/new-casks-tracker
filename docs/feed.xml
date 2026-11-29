@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 28 Nov 2026 23:07:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 04:38:36 +0000</lastBuildDate>
+    <item>
+      <title>Cal Sans Text UI latest</title>
+      <link>https://formulae.brew.sh/cask/font-cal-sans-text-ui</link>
+      <description>— https://github.com/calcom/sans</description>
+      <guid isPermaLink="false">font-cal-sans-text-ui@2026-11-29T04:38:36Z</guid>
+      <pubDate>Sun, 29 Nov 2026 04:38:36 +0000</pubDate>
+    </item>
     <item>
       <title>Bloop.email 1.7.60</title>
       <link>https://formulae.brew.sh/cask/bloopemail</link>
@@ -697,13 +704,6 @@
       <description>— https://github.com/magictype/Madhuban</description>
       <guid isPermaLink="false">font-madhuban@2026-11-01T03:16:37Z</guid>
       <pubDate>Sun, 01 Nov 2026 03:16:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Notational Velocity 2.5.2</title>
-      <link>https://formulae.brew.sh/cask/notational-velocity</link>
-      <description>Store and retrieve notes — https://notational.net/</description>
-      <guid isPermaLink="false">notational-velocity@2026-10-31T16:30:56Z</guid>
-      <pubDate>Sat, 31 Oct 2026 16:30:56 +0000</pubDate>
     </item>
   </channel>
 </rss>
