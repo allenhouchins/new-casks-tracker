@@ -2923,5 +2923,21 @@
     "homepage": "https://github.com/calcom/sans",
     "version": "latest",
     "detected_at": "2026-11-29T04:38:36.955107415Z"
+  },
+  {
+    "token": "nextcloud-office",
+    "name": "Nextcloud Office",
+    "desc": "Desktop editors for documents, spreadsheets and presentations",
+    "homepage": "https://nextcloud.com/office/",
+    "version": "9.3.8,0",
+    "detected_at": "2026-11-29T14:45:17.33018851Z"
+  },
+  {
+    "token": "t3-code-cli",
+    "name": "T3 Code CLI",
+    "desc": "Server and command-line interface for T3 Code",
+    "homepage": "https://t3.codes/",
+    "version": "0.1.13",
+    "detected_at": "2026-11-29T14:45:17.33018851Z"
   }
 ]

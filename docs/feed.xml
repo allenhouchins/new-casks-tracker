@@ -4,7 +4,21 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 29 Nov 2026 04:38:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:45:17 +0000</lastBuildDate>
+    <item>
+      <title>Nextcloud Office 9.3.8,0</title>
+      <link>https://formulae.brew.sh/cask/nextcloud-office</link>
+      <description>Desktop editors for documents, spreadsheets and presentations — https://nextcloud.com/office/</description>
+      <guid isPermaLink="false">nextcloud-office@2026-11-29T14:45:17Z</guid>
+      <pubDate>Sun, 29 Nov 2026 14:45:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>T3 Code CLI 0.1.13</title>
+      <link>https://formulae.brew.sh/cask/t3-code-cli</link>
+      <description>Server and command-line interface for T3 Code — https://t3.codes/</description>
+      <guid isPermaLink="false">t3-code-cli@2026-11-29T14:45:17Z</guid>
+      <pubDate>Sun, 29 Nov 2026 14:45:17 +0000</pubDate>
+    </item>
     <item>
       <title>Cal Sans Text UI latest</title>
       <link>https://formulae.brew.sh/cask/font-cal-sans-text-ui</link>
@@ -690,20 +704,6 @@
       <description>Move any window by holding a modifier key and dragging anywhere on it — https://github.com/XueshiQiao/AnyDrag</description>
       <guid isPermaLink="false">anydrag@2026-11-01T12:19:01Z</guid>
       <pubDate>Sun, 01 Nov 2026 12:19:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Zen 0.28.0</title>
-      <link>https://formulae.brew.sh/cask/irbis-zen</link>
-      <description>System-wide ad-blocker and privacy guard — https://irbis.sh/zen/</description>
-      <guid isPermaLink="false">irbis-zen@2026-11-01T12:19:01Z</guid>
-      <pubDate>Sun, 01 Nov 2026 12:19:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Madhuban latest</title>
-      <link>https://formulae.brew.sh/cask/font-madhuban</link>
-      <description>— https://github.com/magictype/Madhuban</description>
-      <guid isPermaLink="false">font-madhuban@2026-11-01T03:16:37Z</guid>
-      <pubDate>Sun, 01 Nov 2026 03:16:37 +0000</pubDate>
     </item>
   </channel>
 </rss>
