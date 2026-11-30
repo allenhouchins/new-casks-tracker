@@ -4,7 +4,28 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 29 Nov 2026 23:30:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:08:58 +0000</lastBuildDate>
+    <item>
+      <title>Floodtide 1.6.5</title>
+      <link>https://formulae.brew.sh/cask/floodtide</link>
+      <description>Find and install updates for installed applications — https://bhopstudio.com/floodtide</description>
+      <guid isPermaLink="false">floodtide@2026-11-30T05:08:58Z</guid>
+      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>greycard 0.13.1</title>
+      <link>https://formulae.brew.sh/cask/greycard</link>
+      <description>Raw photo editor — https://greycard.org/</description>
+      <guid isPermaLink="false">greycard@2026-11-30T05:08:58Z</guid>
+      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>LocalSR 0.6.3-beta</title>
+      <link>https://formulae.brew.sh/cask/localsr</link>
+      <description>Offline image and video upscaler — https://localsr.com/</description>
+      <guid isPermaLink="false">localsr@2026-11-30T05:08:58Z</guid>
+      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
+    </item>
     <item>
       <title>Nextcloud Office 9.3.8,0</title>
       <link>https://formulae.brew.sh/cask/nextcloud-office</link>
@@ -683,27 +704,6 @@
       <description>3D model slicing software for 3D printers, maintained by Bambu Lab — https://bambulab.com/en/download/studio</description>
       <guid isPermaLink="false">bambu-studio@beta@2026-11-02T14:12:52Z</guid>
       <pubDate>Mon, 02 Nov 2026 14:12:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>VoceVista Basic 6.0.2.10487</title>
-      <link>https://formulae.brew.sh/cask/vocevista-basic</link>
-      <description>Real-time voice spectrum analyzer and audio editor — https://www.sygyt.com/</description>
-      <guid isPermaLink="false">vocevista-basic@2026-11-02T14:12:52Z</guid>
-      <pubDate>Mon, 02 Nov 2026 14:12:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>CodeBurn 0.9.27</title>
-      <link>https://formulae.brew.sh/cask/codeburn-app</link>
-      <description>Track AI coding token usage and cost — https://codeburn.app/</description>
-      <guid isPermaLink="false">codeburn-app@2026-11-01T21:29:45Z</guid>
-      <pubDate>Sun, 01 Nov 2026 21:29:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>AnyDrag 26.10.121</title>
-      <link>https://formulae.brew.sh/cask/anydrag</link>
-      <description>Move any window by holding a modifier key and dragging anywhere on it — https://github.com/XueshiQiao/AnyDrag</description>
-      <guid isPermaLink="false">anydrag@2026-11-01T12:19:01Z</guid>
-      <pubDate>Sun, 01 Nov 2026 12:19:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
