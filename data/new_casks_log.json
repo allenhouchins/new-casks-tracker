@@ -2963,5 +2963,45 @@
     "homepage": "https://localsr.com/",
     "version": "0.6.3-beta",
     "detected_at": "2026-11-30T05:08:58.985723148Z"
+  },
+  {
+    "token": "anicraft",
+    "name": "AniCraft",
+    "desc": "2D animation editor",
+    "homepage": "https://github.com/storytold/anicraft",
+    "version": "0.3.0",
+    "detected_at": "2026-11-30T17:47:49.178319752Z"
+  },
+  {
+    "token": "bambusuite",
+    "name": "Bambu Suite",
+    "desc": "Software for laser cutting, blade cutting and pen drawing",
+    "homepage": "https://bambulab.com/en/download/suite",
+    "version": "01.06.00.00,20261103_165339_121",
+    "detected_at": "2026-11-30T17:47:49.178319752Z"
+  },
+  {
+    "token": "bibigpt",
+    "name": "BibiGPT",
+    "desc": "AI video and audio summariser",
+    "homepage": "https://bibigpt.co/",
+    "version": "4.843.0",
+    "detected_at": "2026-11-30T17:47:49.178319752Z"
+  },
+  {
+    "token": "materialcraft",
+    "name": "MaterialCraft",
+    "desc": "Node-based procedural material designer",
+    "homepage": "https://getartcraft.com/apps/materialcraft",
+    "version": "0.4.1",
+    "detected_at": "2026-11-30T17:47:49.178319752Z"
+  },
+  {
+    "token": "texturecraft",
+    "name": "TextureCraft",
+    "desc": "3D texture painting tool",
+    "homepage": "https://github.com/storytold/texturecraft",
+    "version": "0.6.1",
+    "detected_at": "2026-11-30T17:47:49.178319752Z"
   }
 ]

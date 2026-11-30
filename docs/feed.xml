@@ -4,7 +4,42 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 30 Nov 2026 05:08:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:47:49 +0000</lastBuildDate>
+    <item>
+      <title>AniCraft 0.3.0</title>
+      <link>https://formulae.brew.sh/cask/anicraft</link>
+      <description>2D animation editor — https://github.com/storytold/anicraft</description>
+      <guid isPermaLink="false">anicraft@2026-11-30T17:47:49Z</guid>
+      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bambu Suite 01.06.00.00,20261103_165339_121</title>
+      <link>https://formulae.brew.sh/cask/bambusuite</link>
+      <description>Software for laser cutting, blade cutting and pen drawing — https://bambulab.com/en/download/suite</description>
+      <guid isPermaLink="false">bambusuite@2026-11-30T17:47:49Z</guid>
+      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>BibiGPT 4.843.0</title>
+      <link>https://formulae.brew.sh/cask/bibigpt</link>
+      <description>AI video and audio summariser — https://bibigpt.co/</description>
+      <guid isPermaLink="false">bibigpt@2026-11-30T17:47:49Z</guid>
+      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>MaterialCraft 0.4.1</title>
+      <link>https://formulae.brew.sh/cask/materialcraft</link>
+      <description>Node-based procedural material designer — https://getartcraft.com/apps/materialcraft</description>
+      <guid isPermaLink="false">materialcraft@2026-11-30T17:47:49Z</guid>
+      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>TextureCraft 0.6.1</title>
+      <link>https://formulae.brew.sh/cask/texturecraft</link>
+      <description>3D texture painting tool — https://github.com/storytold/texturecraft</description>
+      <guid isPermaLink="false">texturecraft@2026-11-30T17:47:49Z</guid>
+      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
+    </item>
     <item>
       <title>Floodtide 1.6.5</title>
       <link>https://formulae.brew.sh/cask/floodtide</link>
@@ -669,41 +704,6 @@
       <description>Event trigger and show automation tool for Pioneer CDJs — https://github.com/Deep-Symmetry/beat-link-trigger</description>
       <guid isPermaLink="false">beat-link-trigger@2026-11-04T03:55:30Z</guid>
       <pubDate>Wed, 04 Nov 2026 03:55:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Meta VR Developer Hub 6.6.0,16711ddde7b0cf840af1e69ed05ebac5</title>
-      <link>https://formulae.brew.sh/cask/meta-vr-developer-hub</link>
-      <description>VR development tool — https://developer.oculus.com/meta-quest-developer-hub/</description>
-      <guid isPermaLink="false">meta-vr-developer-hub@2026-11-04T03:55:30Z</guid>
-      <pubDate>Wed, 04 Nov 2026 03:55:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenScreen 2.1.2</title>
-      <link>https://formulae.brew.sh/cask/openscreen</link>
-      <description>Screen recorder and demo video editor — https://getopenscreen.com/</description>
-      <guid isPermaLink="false">openscreen@2026-11-04T03:55:30Z</guid>
-      <pubDate>Wed, 04 Nov 2026 03:55:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Spotify Soloist latest</title>
-      <link>https://formulae.brew.sh/cask/spotify-soloist</link>
-      <description>Headless Spotify client — https://developer.spotify.com/documentation/soloist</description>
-      <guid isPermaLink="false">spotify-soloist@2026-11-04T03:55:30Z</guid>
-      <pubDate>Wed, 04 Nov 2026 03:55:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>AudioRoute 1.2.10</title>
-      <link>https://formulae.brew.sh/cask/audioroute</link>
-      <description>System and per-app audio capture tool — https://audio-route.com/</description>
-      <guid isPermaLink="false">audioroute@2026-11-03T13:15:56Z</guid>
-      <pubDate>Tue, 03 Nov 2026 13:15:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bambu Studio Beta 02.08.04.61,20260929132640,02.08.04.57</title>
-      <link>https://formulae.brew.sh/cask/bambu-studio@beta</link>
-      <description>3D model slicing software for 3D printers, maintained by Bambu Lab — https://bambulab.com/en/download/studio</description>
-      <guid isPermaLink="false">bambu-studio@beta@2026-11-02T14:12:52Z</guid>
-      <pubDate>Mon, 02 Nov 2026 14:12:52 +0000</pubDate>
     </item>
   </channel>
 </rss>
