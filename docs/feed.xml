@@ -4,7 +4,21 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 30 Nov 2026 17:47:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:07:47 +0000</lastBuildDate>
+    <item>
+      <title>Avec 1.0.1</title>
+      <link>https://formulae.brew.sh/cask/avec</link>
+      <description>Email client for Gmail — https://www.avec.ai/</description>
+      <guid isPermaLink="false">avec@2026-12-01T08:07:47Z</guid>
+      <pubDate>Tue, 01 Dec 2026 08:07:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tabletist 0.8.0</title>
+      <link>https://formulae.brew.sh/cask/tabletist</link>
+      <description>Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files — https://igor.works/tabletist/</description>
+      <guid isPermaLink="false">tabletist@2026-12-01T08:07:47Z</guid>
+      <pubDate>Tue, 01 Dec 2026 08:07:47 +0000</pubDate>
+    </item>
     <item>
       <title>AniCraft 0.3.0</title>
       <link>https://formulae.brew.sh/cask/anicraft</link>
@@ -690,20 +704,6 @@
       <description>Native workspace for sandboxed coding agents — https://mikemcquaid.com/sanductor/</description>
       <guid isPermaLink="false">sanductor@2026-11-04T13:28:45Z</guid>
       <pubDate>Wed, 04 Nov 2026 13:28:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Screendrop 0.37.1</title>
-      <link>https://formulae.brew.sh/cask/screendrop</link>
-      <description>Screenshot and screen recording tool — https://github.com/fayazara/Screendrop</description>
-      <guid isPermaLink="false">screendrop@2026-11-04T13:28:45Z</guid>
-      <pubDate>Wed, 04 Nov 2026 13:28:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Beat Link Trigger 8.0.0</title>
-      <link>https://formulae.brew.sh/cask/beat-link-trigger</link>
-      <description>Event trigger and show automation tool for Pioneer CDJs — https://github.com/Deep-Symmetry/beat-link-trigger</description>
-      <guid isPermaLink="false">beat-link-trigger@2026-11-04T03:55:30Z</guid>
-      <pubDate>Wed, 04 Nov 2026 03:55:30 +0000</pubDate>
     </item>
   </channel>
 </rss>
