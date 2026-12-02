@@ -3019,5 +3019,45 @@
     "homepage": "https://igor.works/tabletist/",
     "version": "0.8.0",
     "detected_at": "2026-12-01T08:07:47.94156008Z"
+  },
+  {
+    "token": "grok-build-app",
+    "name": "Grok Build",
+    "desc": "Write, edit, and chat about your code with AI",
+    "homepage": "https://www.cursor.com/",
+    "version": "3.32.25,d3b7354f6e7809088c6623719f50cfbdf33a048f",
+    "detected_at": "2026-12-02T09:45:59.635016403Z"
+  },
+  {
+    "token": "motty",
+    "name": "Motty",
+    "desc": "SSH and SFTP client",
+    "homepage": "https://motty.page/",
+    "version": "0.4.51",
+    "detected_at": "2026-12-02T09:45:59.635016403Z"
+  },
+  {
+    "token": "pruneo",
+    "name": "Pruneo",
+    "desc": "Disk cleaner that quarantines files before deleting them",
+    "homepage": "https://pruneo.app/",
+    "version": "1.6.1",
+    "detected_at": "2026-12-02T09:45:59.635016403Z"
+  },
+  {
+    "token": "tinyhand",
+    "name": "TinyHand",
+    "desc": "Hand on a stick for pointing at things on the screen",
+    "homepage": "https://tinyhand.app/",
+    "version": "1.1.0",
+    "detected_at": "2026-12-02T09:45:59.635016403Z"
+  },
+  {
+    "token": "wordpress-studio",
+    "name": "WordPress Studio",
+    "desc": "WordPress local development environment",
+    "homepage": "https://wordpress.studio/",
+    "version": "2.4.0,27047",
+    "detected_at": "2026-12-02T09:45:59.635016403Z"
   }
 ]

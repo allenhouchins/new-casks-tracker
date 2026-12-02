@@ -4,7 +4,42 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 01 Dec 2026 08:07:47 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 09:45:59 +0000</lastBuildDate>
+    <item>
+      <title>Grok Build 3.32.25,d3b7354f6e7809088c6623719f50cfbdf33a048f</title>
+      <link>https://formulae.brew.sh/cask/grok-build-app</link>
+      <description>Write, edit, and chat about your code with AI — https://www.cursor.com/</description>
+      <guid isPermaLink="false">grok-build-app@2026-12-02T09:45:59Z</guid>
+      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Motty 0.4.51</title>
+      <link>https://formulae.brew.sh/cask/motty</link>
+      <description>SSH and SFTP client — https://motty.page/</description>
+      <guid isPermaLink="false">motty@2026-12-02T09:45:59Z</guid>
+      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pruneo 1.6.1</title>
+      <link>https://formulae.brew.sh/cask/pruneo</link>
+      <description>Disk cleaner that quarantines files before deleting them — https://pruneo.app/</description>
+      <guid isPermaLink="false">pruneo@2026-12-02T09:45:59Z</guid>
+      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>TinyHand 1.1.0</title>
+      <link>https://formulae.brew.sh/cask/tinyhand</link>
+      <description>Hand on a stick for pointing at things on the screen — https://tinyhand.app/</description>
+      <guid isPermaLink="false">tinyhand@2026-12-02T09:45:59Z</guid>
+      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>WordPress Studio 2.4.0,27047</title>
+      <link>https://formulae.brew.sh/cask/wordpress-studio</link>
+      <description>WordPress local development environment — https://wordpress.studio/</description>
+      <guid isPermaLink="false">wordpress-studio@2026-12-02T09:45:59Z</guid>
+      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
+    </item>
     <item>
       <title>Avec 1.0.1</title>
       <link>https://formulae.brew.sh/cask/avec</link>
@@ -669,41 +704,6 @@
       <description>Application launcher and productivity tool — https://tinycast.dev/</description>
       <guid isPermaLink="false">tinycast@2026-11-05T13:43:04Z</guid>
       <pubDate>Thu, 05 Nov 2026 13:43:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>EMEETLINK 5.3.8,2026.0814.1137</title>
-      <link>https://formulae.brew.sh/cask/emeetlink</link>
-      <description>Configuration utility for EMEET webcams and speakerphones — https://emeet.com/pages/software-service-downloads</description>
-      <guid isPermaLink="false">emeetlink@2026-11-05T04:15:40Z</guid>
-      <pubDate>Thu, 05 Nov 2026 04:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Vitals 1.9.7</title>
-      <link>https://formulae.brew.sh/cask/fore-studio-vitals</link>
-      <description>System monitor with per-app metrics and history — https://vitalsmac.com/</description>
-      <guid isPermaLink="false">fore-studio-vitals@2026-11-05T04:15:40Z</guid>
-      <pubDate>Thu, 05 Nov 2026 04:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Obelisk 0.6.1</title>
-      <link>https://formulae.brew.sh/cask/obelisk</link>
-      <description>Game launcher for Steam, Epic Games and GOG libraries — https://getobelisk.app/</description>
-      <guid isPermaLink="false">obelisk@2026-11-05T04:15:40Z</guid>
-      <pubDate>Thu, 05 Nov 2026 04:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Oleafly 0.4.10</title>
-      <link>https://formulae.brew.sh/cask/oleafly</link>
-      <description>LaTeX, Typst and Markdown editor for research writing — https://oleafly.com/</description>
-      <guid isPermaLink="false">oleafly@2026-11-05T04:15:40Z</guid>
-      <pubDate>Thu, 05 Nov 2026 04:15:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sanductor 1.0.0</title>
-      <link>https://formulae.brew.sh/cask/sanductor</link>
-      <description>Native workspace for sandboxed coding agents — https://mikemcquaid.com/sanductor/</description>
-      <guid isPermaLink="false">sanductor@2026-11-04T13:28:45Z</guid>
-      <pubDate>Wed, 04 Nov 2026 13:28:45 +0000</pubDate>
     </item>
   </channel>
 </rss>
