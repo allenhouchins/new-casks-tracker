@@ -3059,5 +3059,37 @@
     "homepage": "https://wordpress.studio/",
     "version": "2.4.0,27047",
     "detected_at": "2026-12-02T09:45:59.635016403Z"
+  },
+  {
+    "token": "asyar",
+    "name": "Asyar",
+    "desc": "Extensible launcher and productivity toolbox",
+    "homepage": "https://asyar.org/",
+    "version": "0.1.2",
+    "detected_at": "2026-12-03T14:08:01.903730902Z"
+  },
+  {
+    "token": "craft-anything",
+    "name": "Craft Anything",
+    "desc": "Reverse-engineering and app rebuilding tool",
+    "homepage": "https://getartcraft.com/apps/craft-anything",
+    "version": "0.6.1",
+    "detected_at": "2026-12-03T14:08:01.903730902Z"
+  },
+  {
+    "token": "network-share-mounter",
+    "name": "Network Share Mounter",
+    "desc": "Automatically mounts SMB, AFP, and WebDAV network shares",
+    "homepage": "https://www.nsm.faumac.rrze.de/",
+    "version": "4.2.2",
+    "detected_at": "2026-12-03T14:08:01.903730902Z"
+  },
+  {
+    "token": "sozoro",
+    "name": "Sozoro",
+    "desc": "Remote client for Codex and Claude coding agents",
+    "homepage": "https://sozoro.k9i.app/",
+    "version": "1.199.1,366",
+    "detected_at": "2026-12-03T14:08:01.903730902Z"
   }
 ]

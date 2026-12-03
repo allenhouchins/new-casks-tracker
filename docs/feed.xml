@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Wed, 02 Dec 2026 09:45:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:08:01 +0000</lastBuildDate>
+    <item>
+      <title>Asyar 0.1.2</title>
+      <link>https://formulae.brew.sh/cask/asyar</link>
+      <description>Extensible launcher and productivity toolbox — https://asyar.org/</description>
+      <guid isPermaLink="false">asyar@2026-12-03T14:08:01Z</guid>
+      <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Craft Anything 0.6.1</title>
+      <link>https://formulae.brew.sh/cask/craft-anything</link>
+      <description>Reverse-engineering and app rebuilding tool — https://getartcraft.com/apps/craft-anything</description>
+      <guid isPermaLink="false">craft-anything@2026-12-03T14:08:01Z</guid>
+      <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Network Share Mounter 4.2.2</title>
+      <link>https://formulae.brew.sh/cask/network-share-mounter</link>
+      <description>Automatically mounts SMB, AFP, and WebDAV network shares — https://www.nsm.faumac.rrze.de/</description>
+      <guid isPermaLink="false">network-share-mounter@2026-12-03T14:08:01Z</guid>
+      <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sozoro 1.199.1,366</title>
+      <link>https://formulae.brew.sh/cask/sozoro</link>
+      <description>Remote client for Codex and Claude coding agents — https://sozoro.k9i.app/</description>
+      <guid isPermaLink="false">sozoro@2026-12-03T14:08:01Z</guid>
+      <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
+    </item>
     <item>
       <title>Grok Build 3.32.25,d3b7354f6e7809088c6623719f50cfbdf33a048f</title>
       <link>https://formulae.brew.sh/cask/grok-build-app</link>
@@ -676,34 +704,6 @@
       <description>Tool to optimise images and vector graphics — https://github.com/antonreshetov/image-optimizer</description>
       <guid isPermaLink="false">image-optimizer@2026-11-06T22:31:54Z</guid>
       <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tendedero 1.8.1</title>
-      <link>https://formulae.brew.sh/cask/tendedero</link>
-      <description>Screenshot and screen recording manager — https://tendedero.app/</description>
-      <guid isPermaLink="false">tendedero@2026-11-06T22:31:54Z</guid>
-      <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Expose 4.2.1</title>
-      <link>https://formulae.brew.sh/cask/expose</link>
-      <description>Tunnel for sharing local web services — https://expose.dev/</description>
-      <guid isPermaLink="false">expose@2026-11-05T13:43:04Z</guid>
-      <pubDate>Thu, 05 Nov 2026 13:43:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>FreeLLMAPI 0.16.19</title>
-      <link>https://formulae.brew.sh/cask/freellmapi</link>
-      <description>Local OpenAI-compatible LLM router — https://freellmapi.co/</description>
-      <guid isPermaLink="false">freellmapi@2026-11-05T13:43:04Z</guid>
-      <pubDate>Thu, 05 Nov 2026 13:43:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tinycast 0.12.8</title>
-      <link>https://formulae.brew.sh/cask/tinycast</link>
-      <description>Application launcher and productivity tool — https://tinycast.dev/</description>
-      <guid isPermaLink="false">tinycast@2026-11-05T13:43:04Z</guid>
-      <pubDate>Thu, 05 Nov 2026 13:43:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
