@@ -3091,5 +3091,13 @@
     "homepage": "https://sozoro.k9i.app/",
     "version": "1.199.1,366",
     "detected_at": "2026-12-03T14:08:01.903730902Z"
+  },
+  {
+    "token": "rex-app",
+    "name": "Rex",
+    "desc": "Terminal multiplexer with persistent sessions",
+    "homepage": "https://www.superlogical.com/rex",
+    "version": "1.0.0,2275",
+    "detected_at": "2026-12-04T09:23:32.103250352Z"
   }
 ]

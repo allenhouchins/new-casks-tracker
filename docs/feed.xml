@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Thu, 03 Dec 2026 14:08:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:23:32 +0000</lastBuildDate>
+    <item>
+      <title>Rex 1.0.0,2275</title>
+      <link>https://formulae.brew.sh/cask/rex-app</link>
+      <description>Terminal multiplexer with persistent sessions — https://www.superlogical.com/rex</description>
+      <guid isPermaLink="false">rex-app@2026-12-04T09:23:32Z</guid>
+      <pubDate>Fri, 04 Dec 2026 09:23:32 +0000</pubDate>
+    </item>
     <item>
       <title>Asyar 0.1.2</title>
       <link>https://formulae.brew.sh/cask/asyar</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/gloom</link>
       <description>Finance terminal — https://gloom.sh/</description>
       <guid isPermaLink="false">gloom@2026-11-06T22:31:54Z</guid>
-      <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Image Optimizer 2.1.0</title>
-      <link>https://formulae.brew.sh/cask/image-optimizer</link>
-      <description>Tool to optimise images and vector graphics — https://github.com/antonreshetov/image-optimizer</description>
-      <guid isPermaLink="false">image-optimizer@2026-11-06T22:31:54Z</guid>
       <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
     </item>
   </channel>
