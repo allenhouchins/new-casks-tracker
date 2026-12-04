@@ -4,7 +4,56 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Fri, 04 Dec 2026 09:23:32 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:05:01 +0000</lastBuildDate>
+    <item>
+      <title>FluxDown 0.6.10</title>
+      <link>https://formulae.brew.sh/cask/fluxdown</link>
+      <description>Multi-protocol download manager — https://fluxdown.com/</description>
+      <guid isPermaLink="false">fluxdown@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Numara 8.2.0</title>
+      <link>https://formulae.brew.sh/cask/numara</link>
+      <description>Notepad calculator — https://numara.io/</description>
+      <guid isPermaLink="false">numara@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>OxideTerm 2.5.0</title>
+      <link>https://formulae.brew.sh/cask/oxideterm</link>
+      <description>SSH client and terminal emulator — https://oxideterm.app/</description>
+      <guid isPermaLink="false">oxideterm@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Quiet 0.2.1</title>
+      <link>https://formulae.brew.sh/cask/quiet-md</link>
+      <description>Markdown editor — https://quiet.md/</description>
+      <guid isPermaLink="false">quiet-md@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rex 1.0.1,2285</title>
+      <link>https://formulae.brew.sh/cask/rex-app@snapshot</link>
+      <description>Terminal multiplexer with persistent sessions — https://www.superlogical.com/rex</description>
+      <guid isPermaLink="false">rex-app@snapshot@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Scape 0.61.1333</title>
+      <link>https://formulae.brew.sh/cask/scape</link>
+      <description>Email client with an AI assistant — https://scape.app/</description>
+      <guid isPermaLink="false">scape@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Snowflake ODBC Driver 4.4.0</title>
+      <link>https://formulae.brew.sh/cask/snowflake-odbc</link>
+      <description>ODBC driver for connecting to Snowflake — https://docs.snowflake.com/en/developer-guide/odbc/odbc</description>
+      <guid isPermaLink="false">snowflake-odbc@2026-12-04T20:05:01Z</guid>
+      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
+    </item>
     <item>
       <title>Rex 1.0.0,2275</title>
       <link>https://formulae.brew.sh/cask/rex-app</link>
@@ -655,55 +704,6 @@
       <description>On-device voice dictation — https://anoma.ly/hex/</description>
       <guid isPermaLink="false">anomaly-hex@2026-11-08T21:28:56Z</guid>
       <pubDate>Sun, 08 Nov 2026 21:28:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Texpile 1.6.2</title>
-      <link>https://formulae.brew.sh/cask/texpile</link>
-      <description>Desktop editor for LaTeX, Typst, and Markdown — https://texpile.com/</description>
-      <guid isPermaLink="false">texpile@2026-11-07T21:13:56Z</guid>
-      <pubDate>Sat, 07 Nov 2026 21:13:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tree Outliner 1.0.11</title>
-      <link>https://formulae.brew.sh/cask/tree-outliner</link>
-      <description>Text outliner — https://noteifyapp.com/tree-outliner/</description>
-      <guid isPermaLink="false">tree-outliner@2026-11-07T21:13:56Z</guid>
-      <pubDate>Sat, 07 Nov 2026 21:13:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Read AI 1.45.0</title>
-      <link>https://formulae.brew.sh/cask/read-ai</link>
-      <description>Meeting recorder, transcriber and summariser — https://www.read.ai/desktop</description>
-      <guid isPermaLink="false">read-ai@2026-11-07T03:45:37Z</guid>
-      <pubDate>Sat, 07 Nov 2026 03:45:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tinycast Beta 0.12.9-beta.134</title>
-      <link>https://formulae.brew.sh/cask/tinycast@beta</link>
-      <description>Application launcher and productivity tool — https://tinycast.dev/</description>
-      <guid isPermaLink="false">tinycast@beta@2026-11-07T03:45:37Z</guid>
-      <pubDate>Sat, 07 Nov 2026 03:45:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>WallpaperMachine 1.9.2</title>
-      <link>https://formulae.brew.sh/cask/wallpapermachine</link>
-      <description>Player for Wallpaper Engine live wallpapers — https://www.wallpapermachine.app/</description>
-      <guid isPermaLink="false">wallpapermachine@2026-11-07T03:45:37Z</guid>
-      <pubDate>Sat, 07 Nov 2026 03:45:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>EMEET STUDIO 2.0.5,20261030_103517</title>
-      <link>https://formulae.brew.sh/cask/emeet-studio</link>
-      <description>Companion app for EMEET webcams — https://emeet.com/pages/software-service-downloads</description>
-      <guid isPermaLink="false">emeet-studio@2026-11-06T22:31:54Z</guid>
-      <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Gloom 0.20.2</title>
-      <link>https://formulae.brew.sh/cask/gloom</link>
-      <description>Finance terminal — https://gloom.sh/</description>
-      <guid isPermaLink="false">gloom@2026-11-06T22:31:54Z</guid>
-      <pubDate>Fri, 06 Nov 2026 22:31:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
