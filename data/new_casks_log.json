@@ -3171,5 +3171,29 @@
     "homepage": "https://netbird.io/",
     "version": "0.84.1",
     "detected_at": "2026-12-05T05:13:26.973377329Z"
+  },
+  {
+    "token": "cra",
+    "name": "Cra",
+    "desc": "Chromium-based web browser",
+    "homepage": "https://crabrowser.app/",
+    "version": "0.1.64",
+    "detected_at": "2026-12-05T14:54:43.768213598Z"
+  },
+  {
+    "token": "kiri",
+    "name": "Kiri",
+    "desc": "Container runtime that runs Docker images in a Linux VM",
+    "homepage": "https://runkiri.com/",
+    "version": "0.3.0",
+    "detected_at": "2026-12-05T14:54:43.768213598Z"
+  },
+  {
+    "token": "winc",
+    "name": "Winc",
+    "desc": "Code editor",
+    "homepage": "https://winc.si/",
+    "version": "0.2.441",
+    "detected_at": "2026-12-05T14:54:43.768213598Z"
   }
 ]

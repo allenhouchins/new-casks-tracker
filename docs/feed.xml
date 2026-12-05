@@ -4,7 +4,28 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 05 Dec 2026 05:13:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:54:43 +0000</lastBuildDate>
+    <item>
+      <title>Cra 0.1.64</title>
+      <link>https://formulae.brew.sh/cask/cra</link>
+      <description>Chromium-based web browser — https://crabrowser.app/</description>
+      <guid isPermaLink="false">cra@2026-12-05T14:54:43Z</guid>
+      <pubDate>Sat, 05 Dec 2026 14:54:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kiri 0.3.0</title>
+      <link>https://formulae.brew.sh/cask/kiri</link>
+      <description>Container runtime that runs Docker images in a Linux VM — https://runkiri.com/</description>
+      <guid isPermaLink="false">kiri@2026-12-05T14:54:43Z</guid>
+      <pubDate>Sat, 05 Dec 2026 14:54:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Winc 0.2.441</title>
+      <link>https://formulae.brew.sh/cask/winc</link>
+      <description>Code editor — https://winc.si/</description>
+      <guid isPermaLink="false">winc@2026-12-05T14:54:43Z</guid>
+      <pubDate>Sat, 05 Dec 2026 14:54:43 +0000</pubDate>
+    </item>
     <item>
       <title>Cloudroom 187</title>
       <link>https://formulae.brew.sh/cask/cloudroom</link>
@@ -683,27 +704,6 @@
       <description>3D globe and atlas for exploring geodata — https://apps.metaebene.me/en/kugelblitz</description>
       <guid isPermaLink="false">kugelblitz@2026-11-10T13:57:43Z</guid>
       <pubDate>Tue, 10 Nov 2026 13:57:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Time 5.30.5</title>
-      <link>https://formulae.brew.sh/cask/time-messenger</link>
-      <description>Corporate messenger — https://time-messenger.ru/</description>
-      <guid isPermaLink="false">time-messenger@2026-11-10T13:57:43Z</guid>
-      <pubDate>Tue, 10 Nov 2026 13:57:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>ByteMail 1.9.22</title>
-      <link>https://formulae.brew.sh/cask/bytemail</link>
-      <description>Email client with an AI assistant — https://bytemailapp.com/</description>
-      <guid isPermaLink="false">bytemail@2026-11-09T14:41:54Z</guid>
-      <pubDate>Mon, 09 Nov 2026 14:41:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Xcasca 1.1.2</title>
-      <link>https://formulae.brew.sh/cask/xcasca</link>
-      <description>SSH terminal and SFTP file transfer client — https://www.xcasca.com/</description>
-      <guid isPermaLink="false">xcasca@2026-11-09T14:41:54Z</guid>
-      <pubDate>Mon, 09 Nov 2026 14:41:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
