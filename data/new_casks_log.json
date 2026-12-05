@@ -3155,5 +3155,21 @@
     "homepage": "https://docs.snowflake.com/en/developer-guide/odbc/odbc",
     "version": "4.4.0",
     "detected_at": "2026-12-04T20:05:01.666633249Z"
+  },
+  {
+    "token": "cloudroom",
+    "name": "Cloudroom",
+    "desc": "Cloud sandboxes for coding agents",
+    "homepage": "https://www.cloudroom.dev/",
+    "version": "187",
+    "detected_at": "2026-12-05T05:13:26.973377329Z"
+  },
+  {
+    "token": "netbird-app",
+    "name": "NetBird",
+    "desc": "Client for WireGuard-based overlay networks",
+    "homepage": "https://netbird.io/",
+    "version": "0.84.1",
+    "detected_at": "2026-12-05T05:13:26.973377329Z"
   }
 ]
