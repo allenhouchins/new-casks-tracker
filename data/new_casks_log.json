@@ -3195,5 +3195,13 @@
     "homepage": "https://winc.si/",
     "version": "0.2.441",
     "detected_at": "2026-12-05T14:54:43.768213598Z"
+  },
+  {
+    "token": "foqos",
+    "name": "Foqos",
+    "desc": "Website blocker synced with the Foqos iPhone app",
+    "homepage": "https://www.foqos.app/mac.html",
+    "version": "0.1.7",
+    "detected_at": "2026-12-06T23:44:45.723789609Z"
   }
 ]

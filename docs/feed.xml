@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 06 Dec 2026 14:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 23:44:45 +0000</lastBuildDate>
+    <item>
+      <title>Foqos 0.1.7</title>
+      <link>https://formulae.brew.sh/cask/foqos</link>
+      <description>Website blocker synced with the Foqos iPhone app — https://www.foqos.app/mac.html</description>
+      <guid isPermaLink="false">foqos@2026-12-06T23:44:45Z</guid>
+      <pubDate>Sun, 06 Dec 2026 23:44:45 +0000</pubDate>
+    </item>
     <item>
       <title>Cra 0.1.64</title>
       <link>https://formulae.brew.sh/cask/cra</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/ftop</link>
       <description>System monitor tool — https://github.com/Nongfsq/ftop</description>
       <guid isPermaLink="false">ftop@2026-11-10T13:57:43Z</guid>
-      <pubDate>Tue, 10 Nov 2026 13:57:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kugelblitz 1.1</title>
-      <link>https://formulae.brew.sh/cask/kugelblitz</link>
-      <description>3D globe and atlas for exploring geodata — https://apps.metaebene.me/en/kugelblitz</description>
-      <guid isPermaLink="false">kugelblitz@2026-11-10T13:57:43Z</guid>
       <pubDate>Tue, 10 Nov 2026 13:57:43 +0000</pubDate>
     </item>
   </channel>
