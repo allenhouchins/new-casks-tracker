@@ -3203,5 +3203,53 @@
     "homepage": "https://www.foqos.app/mac.html",
     "version": "0.1.7",
     "detected_at": "2026-12-06T23:44:45.723789609Z"
+  },
+  {
+    "token": "casement-home",
+    "name": "Casement Home",
+    "desc": "Remote desktop server for Casement clients",
+    "homepage": "https://casement.win/",
+    "version": "1.0.11,2126",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "cycliqplus",
+    "name": "CycliqPlus",
+    "desc": "Manage and export footage from Cycliq bike cameras",
+    "homepage": "https://cycliq.com/pages/cycliqplus-desktop",
+    "version": "4.4.3",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "floe",
+    "name": "Floe",
+    "desc": "Application launcher and command palette",
+    "homepage": "https://www.getthaw.app/floe",
+    "version": "0.6.1",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "jayjay",
+    "name": "JayJay",
+    "desc": "Native GUI for Jujutsu version control",
+    "homepage": "https://jayjay.hewig.dev/",
+    "version": "0.3.25",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "openworker",
+    "name": "OpenWorker",
+    "desc": "AI assistant for research, writing and code review",
+    "homepage": "https://openworker.com/",
+    "version": "0.3.1",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "yosei",
+    "name": "Yosei",
+    "desc": "Remote desktop server",
+    "homepage": "https://yosei.app/",
+    "version": "0.9.29",
+    "detected_at": "2026-12-07T17:53:32.95984023Z"
   }
 ]

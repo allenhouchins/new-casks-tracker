@@ -4,7 +4,49 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 07 Dec 2026 05:13:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:53:32 +0000</lastBuildDate>
+    <item>
+      <title>Casement Home 1.0.11,2126</title>
+      <link>https://formulae.brew.sh/cask/casement-home</link>
+      <description>Remote desktop server for Casement clients — https://casement.win/</description>
+      <guid isPermaLink="false">casement-home@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>CycliqPlus 4.4.3</title>
+      <link>https://formulae.brew.sh/cask/cycliqplus</link>
+      <description>Manage and export footage from Cycliq bike cameras — https://cycliq.com/pages/cycliqplus-desktop</description>
+      <guid isPermaLink="false">cycliqplus@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Floe 0.6.1</title>
+      <link>https://formulae.brew.sh/cask/floe</link>
+      <description>Application launcher and command palette — https://www.getthaw.app/floe</description>
+      <guid isPermaLink="false">floe@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>JayJay 0.3.25</title>
+      <link>https://formulae.brew.sh/cask/jayjay</link>
+      <description>Native GUI for Jujutsu version control — https://jayjay.hewig.dev/</description>
+      <guid isPermaLink="false">jayjay@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenWorker 0.3.1</title>
+      <link>https://formulae.brew.sh/cask/openworker</link>
+      <description>AI assistant for research, writing and code review — https://openworker.com/</description>
+      <guid isPermaLink="false">openworker@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Yosei 0.9.29</title>
+      <link>https://formulae.brew.sh/cask/yosei</link>
+      <description>Remote desktop server — https://yosei.app/</description>
+      <guid isPermaLink="false">yosei@2026-12-07T17:53:32Z</guid>
+      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
+    </item>
     <item>
       <title>Foqos 0.1.7</title>
       <link>https://formulae.brew.sh/cask/foqos</link>
@@ -662,48 +704,6 @@
       <description>Tiling window manager — https://kiwidesk.kiwicanopy.com/</description>
       <guid isPermaLink="false">kiwidesk@2026-11-11T23:51:29Z</guid>
       <pubDate>Wed, 11 Nov 2026 23:51:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nod 0.6.2</title>
-      <link>https://formulae.brew.sh/cask/nod</link>
-      <description>Personal AI agent — https://nod.n8n.io/</description>
-      <guid isPermaLink="false">nod@2026-11-11T23:51:29Z</guid>
-      <pubDate>Wed, 11 Nov 2026 23:51:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>Teamwork Graph CLI 1.4.4</title>
-      <link>https://formulae.brew.sh/cask/teamwork-graph-cli</link>
-      <description>Command-line interface for Atlassian Teamwork Graph — https://developer.atlassian.com/cloud/twg-cli</description>
-      <guid isPermaLink="false">teamwork-graph-cli@2026-11-11T23:51:29Z</guid>
-      <pubDate>Wed, 11 Nov 2026 23:51:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>RustGIS 0.6.0</title>
-      <link>https://formulae.brew.sh/cask/rustgis</link>
-      <description>GIS platform — https://rustgis.app/</description>
-      <guid isPermaLink="false">rustgis@2026-11-11T13:12:26Z</guid>
-      <pubDate>Wed, 11 Nov 2026 13:12:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Blick 0.5.2</title>
-      <link>https://formulae.brew.sh/cask/blick</link>
-      <description>Video editor — https://blickeditor.com/</description>
-      <guid isPermaLink="false">blick@2026-11-11T03:46:21Z</guid>
-      <pubDate>Wed, 11 Nov 2026 03:46:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>WISO Steuer 2027 34.00.1600</title>
-      <link>https://formulae.brew.sh/cask/wiso-steuer-2027</link>
-      <description>Tax declaration for the fiscal year 2026 — https://www.buhl.de/download/wiso-steuer-2027/</description>
-      <guid isPermaLink="false">wiso-steuer-2027@2026-11-11T03:46:21Z</guid>
-      <pubDate>Wed, 11 Nov 2026 03:46:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>ftop 0.2.10</title>
-      <link>https://formulae.brew.sh/cask/ftop</link>
-      <description>System monitor tool — https://github.com/Nongfsq/ftop</description>
-      <guid isPermaLink="false">ftop@2026-11-10T13:57:43Z</guid>
-      <pubDate>Tue, 10 Nov 2026 13:57:43 +0000</pubDate>
     </item>
   </channel>
 </rss>
