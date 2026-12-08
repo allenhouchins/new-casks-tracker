@@ -3251,5 +3251,53 @@
     "homepage": "https://yosei.app/",
     "version": "0.9.29",
     "detected_at": "2026-12-07T17:53:32.95984023Z"
+  },
+  {
+    "token": "khua",
+    "name": "Khua Player",
+    "desc": "Video player",
+    "homepage": "https://khua.app/",
+    "version": "0.9.0",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "little-snitch@6",
+    "name": "Little Snitch",
+    "desc": "Host-based application firewall",
+    "homepage": "https://www.obdev.at/products/littlesnitch/index.html",
+    "version": "6.6",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "mailx",
+    "name": "MailX",
+    "desc": "Email client",
+    "homepage": "https://mailxapp.com/",
+    "version": "0.7.1",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "paperback",
+    "name": "Paperback",
+    "desc": "Accessible ebook and document reader",
+    "homepage": "https://paperback.dev/",
+    "version": "1.1.0",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "programmabletooltip",
+    "name": "Programmable Tooltip",
+    "desc": "Tooltip with user-defined actions for text selected in any app",
+    "homepage": "https://programmabletooltip.com/",
+    "version": "4.1.0",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "qoder-cn",
+    "name": "Qoder CN",
+    "desc": "Agentic coding platform (China edition)",
+    "homepage": "https://qoder.cn/",
+    "version": "0.6.6",
+    "detected_at": "2026-12-08T17:27:27.871258891Z"
   }
 ]

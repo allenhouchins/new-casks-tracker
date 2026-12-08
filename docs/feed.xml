@@ -4,7 +4,49 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 08 Dec 2026 05:54:43 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:27:27 +0000</lastBuildDate>
+    <item>
+      <title>Khua Player 0.9.0</title>
+      <link>https://formulae.brew.sh/cask/khua</link>
+      <description>Video player — https://khua.app/</description>
+      <guid isPermaLink="false">khua@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Little Snitch 6.6</title>
+      <link>https://formulae.brew.sh/cask/little-snitch@6</link>
+      <description>Host-based application firewall — https://www.obdev.at/products/littlesnitch/index.html</description>
+      <guid isPermaLink="false">little-snitch@6@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>MailX 0.7.1</title>
+      <link>https://formulae.brew.sh/cask/mailx</link>
+      <description>Email client — https://mailxapp.com/</description>
+      <guid isPermaLink="false">mailx@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Paperback 1.1.0</title>
+      <link>https://formulae.brew.sh/cask/paperback</link>
+      <description>Accessible ebook and document reader — https://paperback.dev/</description>
+      <guid isPermaLink="false">paperback@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Programmable Tooltip 4.1.0</title>
+      <link>https://formulae.brew.sh/cask/programmabletooltip</link>
+      <description>Tooltip with user-defined actions for text selected in any app — https://programmabletooltip.com/</description>
+      <guid isPermaLink="false">programmabletooltip@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qoder CN 0.6.6</title>
+      <link>https://formulae.brew.sh/cask/qoder-cn</link>
+      <description>Agentic coding platform (China edition) — https://qoder.cn/</description>
+      <guid isPermaLink="false">qoder-cn@2026-12-08T17:27:27Z</guid>
+      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
+    </item>
     <item>
       <title>Casement Home 1.0.11,2126</title>
       <link>https://formulae.brew.sh/cask/casement-home</link>
@@ -662,48 +704,6 @@
       <description>LaTeX editor — https://leo1oel.github.io/lattice/</description>
       <guid isPermaLink="false">lattice@2026-11-13T13:38:39Z</guid>
       <pubDate>Fri, 13 Nov 2026 13:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yandex Document 1.1.0</title>
-      <link>https://formulae.brew.sh/cask/yandex-document</link>
-      <description>Document and spreadsheet editor — https://360.yandex.ru/documents/desktop/</description>
-      <guid isPermaLink="false">yandex-document@2026-11-13T13:38:39Z</guid>
-      <pubDate>Fri, 13 Nov 2026 13:38:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sable 2.3.8</title>
-      <link>https://formulae.brew.sh/cask/sable</link>
-      <description>Client for the Matrix chat network — https://sable.moe/</description>
-      <guid isPermaLink="false">sable@2026-11-13T04:07:19Z</guid>
-      <pubDate>Fri, 13 Nov 2026 04:07:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>DevTools 2.11.0</title>
-      <link>https://formulae.brew.sh/cask/devtools</link>
-      <description>Collection of developer utilities — https://github.com/me-shaon/devtools</description>
-      <guid isPermaLink="false">devtools@2026-11-12T14:15:15Z</guid>
-      <pubDate>Thu, 12 Nov 2026 14:15:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plezy 2.26.0</title>
-      <link>https://formulae.brew.sh/cask/plezy</link>
-      <description>Client for Plex, Jellyfin and Emby media servers — https://plezy.app/</description>
-      <guid isPermaLink="false">plezy@2026-11-12T14:15:15Z</guid>
-      <pubDate>Thu, 12 Nov 2026 14:15:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Parallels Desktop 26.5.0-57613</title>
-      <link>https://formulae.brew.sh/cask/parallels@26</link>
-      <description>Desktop virtualization software — https://www.parallels.com/products/desktop/</description>
-      <guid isPermaLink="false">parallels@26@2026-11-12T04:55:15Z</guid>
-      <pubDate>Thu, 12 Nov 2026 04:55:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>KiwiDesk 4.2.1</title>
-      <link>https://formulae.brew.sh/cask/kiwidesk</link>
-      <description>Tiling window manager — https://kiwidesk.kiwicanopy.com/</description>
-      <guid isPermaLink="false">kiwidesk@2026-11-11T23:51:29Z</guid>
-      <pubDate>Wed, 11 Nov 2026 23:51:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
