@@ -3299,5 +3299,69 @@
     "homepage": "https://qoder.cn/",
     "version": "0.6.6",
     "detected_at": "2026-12-08T17:27:27.871258891Z"
+  },
+  {
+    "token": "capy",
+    "name": "Capy",
+    "desc": "Desktop app for coding agents",
+    "homepage": "https://capy.ai/",
+    "version": "0.11.1",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "cmdr",
+    "name": "Cmdr",
+    "desc": "Two-pane file manager",
+    "homepage": "https://getcmdr.com/",
+    "version": "0.63.0",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "etcher",
+    "name": "Etcher",
+    "desc": "Tool to flash OS images to SD cards \u0026 USB drives",
+    "homepage": "https://balena.io/etcher",
+    "version": "2.1.12",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "ohmyshot",
+    "name": "OhMyShot",
+    "desc": "Screen capture and recording tool",
+    "homepage": "https://www.ohmyshot.org/",
+    "version": "0.9.0",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "osmates",
+    "name": "OSMates",
+    "desc": "Virtual machine manager that AI agents can control",
+    "homepage": "https://osmates.com/",
+    "version": "0.4.0",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "snowhush",
+    "name": "Snowhush",
+    "desc": "Animated weather effects on the desktop",
+    "homepage": "https://snowhush.app/",
+    "version": "0.15.0",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "yogurt",
+    "name": "Yogurt",
+    "desc": "Meeting recorder, transcriber and note taker",
+    "homepage": "https://yogurt.so/",
+    "version": "0.3.115",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "yuzeguitarist-deck",
+    "name": "Deck",
+    "desc": "Clipboard manager",
+    "homepage": "https://deckclip.app/",
+    "version": "1.4.7",
+    "detected_at": "2026-12-09T19:41:28.744926734Z"
   }
 ]
