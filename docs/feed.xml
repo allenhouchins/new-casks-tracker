@@ -4,7 +4,28 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Thu, 10 Dec 2026 12:04:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:44:21 +0000</lastBuildDate>
+    <item>
+      <title>Ellipsus 0.1.16</title>
+      <link>https://formulae.brew.sh/cask/ellipsus</link>
+      <description>Collaborative writing tool — https://ellipsus.com/</description>
+      <guid isPermaLink="false">ellipsus@2026-12-11T08:44:21Z</guid>
+      <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Hark 0.1.27</title>
+      <link>https://formulae.brew.sh/cask/hark</link>
+      <description>AI assistant — https://hark.com/mac</description>
+      <guid isPermaLink="false">hark@2026-12-11T08:44:21Z</guid>
+      <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
+    </item>
+    <item>
+      <title>Punkto 0.1.1</title>
+      <link>https://formulae.brew.sh/cask/punkto</link>
+      <description>Menu bar item hider — https://www.getthaw.app/punkto</description>
+      <guid isPermaLink="false">punkto@2026-12-11T08:44:21Z</guid>
+      <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
+    </item>
     <item>
       <title>Capy 0.11.1</title>
       <link>https://formulae.brew.sh/cask/capy</link>
@@ -683,27 +704,6 @@
       <description>Share clipboard contents between devices over a local network — https://www.ntwind.com/remote/clipboard.html</description>
       <guid isPermaLink="false">clipboard-remote@2026-11-17T01:18:02Z</guid>
       <pubDate>Tue, 17 Nov 2026 01:18:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>hora Calendar 3.0.3,658</title>
-      <link>https://formulae.brew.sh/cask/hora-calendar</link>
-      <description>Google Calendar client — https://horacal.app/</description>
-      <guid isPermaLink="false">hora-calendar@2026-11-16T14:18:04Z</guid>
-      <pubDate>Mon, 16 Nov 2026 14:18:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Open Screen Sharing 1.0.6</title>
-      <link>https://formulae.brew.sh/cask/open-screen-sharing</link>
-      <description>Remote desktop client for VNC and RDP — https://github.com/nekohasekai/open-screen-sharing</description>
-      <guid isPermaLink="false">open-screen-sharing@2026-11-16T14:18:04Z</guid>
-      <pubDate>Mon, 16 Nov 2026 14:18:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pake 1.7.1</title>
-      <link>https://formulae.brew.sh/cask/pake-app</link>
-      <description>Turn websites into desktop apps without a toolchain — https://pake.run/</description>
-      <guid isPermaLink="false">pake-app@2026-11-16T14:18:04Z</guid>
-      <pubDate>Mon, 16 Nov 2026 14:18:04 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -3363,5 +3363,29 @@
     "homepage": "https://deckclip.app/",
     "version": "1.4.7",
     "detected_at": "2026-12-09T19:41:28.744926734Z"
+  },
+  {
+    "token": "ellipsus",
+    "name": "Ellipsus",
+    "desc": "Collaborative writing tool",
+    "homepage": "https://ellipsus.com/",
+    "version": "0.1.16",
+    "detected_at": "2026-12-11T08:44:21.128315343Z"
+  },
+  {
+    "token": "hark",
+    "name": "Hark",
+    "desc": "AI assistant",
+    "homepage": "https://hark.com/mac",
+    "version": "0.1.27",
+    "detected_at": "2026-12-11T08:44:21.128315343Z"
+  },
+  {
+    "token": "punkto",
+    "name": "Punkto",
+    "desc": "Menu bar item hider",
+    "homepage": "https://www.getthaw.app/punkto",
+    "version": "0.1.1",
+    "detected_at": "2026-12-11T08:44:21.128315343Z"
   }
 ]
