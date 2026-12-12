@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Fri, 11 Dec 2026 08:44:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 04:47:12 +0000</lastBuildDate>
+    <item>
+      <title>Claude Duet 1.261211,48853914224</title>
+      <link>https://formulae.brew.sh/cask/claude-duet</link>
+      <description>Anthropic&#39;s AI agent desktop app — https://claude.com/product/claude-duet</description>
+      <guid isPermaLink="false">claude-duet@2026-12-12T04:47:12Z</guid>
+      <pubDate>Sat, 12 Dec 2026 04:47:12 +0000</pubDate>
+    </item>
     <item>
       <title>Ellipsus 0.1.16</title>
       <link>https://formulae.brew.sh/cask/ellipsus</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/byos</link>
       <description>Companion app for Byos Secure Edge devices — https://www.byos.io/</description>
       <guid isPermaLink="false">byos@2026-11-17T01:18:02Z</guid>
-      <pubDate>Tue, 17 Nov 2026 01:18:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Clipboard Remote 2.0.3</title>
-      <link>https://formulae.brew.sh/cask/clipboard-remote</link>
-      <description>Share clipboard contents between devices over a local network — https://www.ntwind.com/remote/clipboard.html</description>
-      <guid isPermaLink="false">clipboard-remote@2026-11-17T01:18:02Z</guid>
       <pubDate>Tue, 17 Nov 2026 01:18:02 +0000</pubDate>
     </item>
   </channel>

@@ -3387,5 +3387,13 @@
     "homepage": "https://www.getthaw.app/punkto",
     "version": "0.1.1",
     "detected_at": "2026-12-11T08:44:21.128315343Z"
+  },
+  {
+    "token": "claude-duet",
+    "name": "Claude Duet",
+    "desc": "Anthropic's AI agent desktop app",
+    "homepage": "https://claude.com/product/claude-duet",
+    "version": "1.261211,48853914224",
+    "detected_at": "2026-12-12T04:47:12.886029437Z"
   }
 ]
