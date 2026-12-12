@@ -4,7 +4,28 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 12 Dec 2026 04:47:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:16:08 +0000</lastBuildDate>
+    <item>
+      <title>InterviewMan 2.7.16</title>
+      <link>https://formulae.brew.sh/cask/interviewman</link>
+      <description>AI interview assistant — https://interviewman.com/</description>
+      <guid isPermaLink="false">interviewman@2026-12-12T21:16:08Z</guid>
+      <pubDate>Sat, 12 Dec 2026 21:16:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pickle 1.1.3,202612121125</title>
+      <link>https://formulae.brew.sh/cask/pickle-app</link>
+      <description>Personal AI agent — https://pickle.com/</description>
+      <guid isPermaLink="false">pickle-app@2026-12-12T21:16:08Z</guid>
+      <pubDate>Sat, 12 Dec 2026 21:16:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Webspace 0.5.1</title>
+      <link>https://formulae.brew.sh/cask/webspace</link>
+      <description>Site-specific browser for web apps — https://github.com/theoden8/webspace_app</description>
+      <guid isPermaLink="false">webspace@2026-12-12T21:16:08Z</guid>
+      <pubDate>Sat, 12 Dec 2026 21:16:08 +0000</pubDate>
+    </item>
     <item>
       <title>Claude Duet 1.261211,48853914224</title>
       <link>https://formulae.brew.sh/cask/claude-duet</link>
@@ -683,27 +704,6 @@
       <description>Extra panels for apps, files and folders — https://noteifyapp.com/multidock/</description>
       <guid isPermaLink="false">multidock@2026-11-17T15:10:27Z</guid>
       <pubDate>Tue, 17 Nov 2026 15:10:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Screenshot Remote 2.0.3</title>
-      <link>https://formulae.brew.sh/cask/screenshot-remote</link>
-      <description>Capture screenshots on remote computers over a local network — https://www.ntwind.com/remote/screenshot.html</description>
-      <guid isPermaLink="false">screenshot-remote@2026-11-17T15:10:27Z</guid>
-      <pubDate>Tue, 17 Nov 2026 15:10:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Upload Remote 2.0.3</title>
-      <link>https://formulae.brew.sh/cask/upload-remote</link>
-      <description>Transfer files between devices over a local network — https://www.ntwind.com/remote/upload.html</description>
-      <guid isPermaLink="false">upload-remote@2026-11-17T15:10:27Z</guid>
-      <pubDate>Tue, 17 Nov 2026 15:10:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Byos 2.3.6</title>
-      <link>https://formulae.brew.sh/cask/byos</link>
-      <description>Companion app for Byos Secure Edge devices — https://www.byos.io/</description>
-      <guid isPermaLink="false">byos@2026-11-17T01:18:02Z</guid>
-      <pubDate>Tue, 17 Nov 2026 01:18:02 +0000</pubDate>
     </item>
   </channel>
 </rss>
