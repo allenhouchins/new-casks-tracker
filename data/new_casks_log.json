@@ -3419,5 +3419,53 @@
     "homepage": "https://github.com/theoden8/webspace_app",
     "version": "0.5.1",
     "detected_at": "2026-12-12T21:16:08.041491158Z"
+  },
+  {
+    "token": "ego-lite",
+    "name": "ego lite",
+    "desc": "Browser for AI agents to run web automation",
+    "homepage": "https://lite.ego.app/",
+    "version": "0.6.5.30",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "gwscli",
+    "name": "Google Workspace CLI",
+    "desc": "Command-line interface for Google Workspace",
+    "homepage": "https://developers.google.com/workspace/guides/workspace-cli",
+    "version": "latest",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "kubetail-app",
+    "name": "Kubetail",
+    "desc": "AI-first monitoring and troubleshooting app for Kubernetes",
+    "homepage": "https://www.kubetail.com/",
+    "version": "0.1.1",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "loomfy",
+    "name": "Loomfy",
+    "desc": "On-device meeting transcription and AI summaries",
+    "homepage": "https://loomfy.ai/",
+    "version": "2.0.1",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "lutris",
+    "name": "Lutris",
+    "desc": "Video game manager and launcher",
+    "homepage": "https://lutris.net/",
+    "version": "0.5.23",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "runcat-neo",
+    "name": "RunCat Neo",
+    "desc": "Menu bar system monitor using a running cat animation",
+    "homepage": "https://runcat-dev.github.io/RunCatNeo/",
+    "version": "1.2.0",
+    "detected_at": "2026-12-13T10:49:04.585272735Z"
   }
 ]
