@@ -3467,5 +3467,77 @@
     "homepage": "https://runcat-dev.github.io/RunCatNeo/",
     "version": "1.2.0",
     "detected_at": "2026-12-13T10:49:04.585272735Z"
+  },
+  {
+    "token": "font-google-sans-gurage",
+    "name": "Google Sans Gurage",
+    "desc": "Sans serif typeface for Ethiopic and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesansgurage",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "font-google-sans-khmer-loopless",
+    "name": "Google Sans Khmer Loopless",
+    "desc": "Sans serif typeface for Khmer and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesanskhmerloopless",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "font-google-sans-lao-loopless",
+    "name": "Google Sans Lao Loopless",
+    "desc": "Sans serif typeface for Lao and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesanslaoloopless",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "font-google-sans-thai-loopless",
+    "name": "Google Sans Thai Loopless",
+    "desc": "Sans serif typeface for Thai and Latin",
+    "homepage": "https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "font-metropolitan-line",
+    "name": "Metropolitan Line",
+    "desc": "Sans serif typeface",
+    "homepage": "https://github.com/googlefonts/metropolitan-line",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "font-sistype",
+    "name": "Sistype",
+    "desc": "Sans serif typeface by Florencia Sisti",
+    "homepage": "https://github.com/googlefonts/sistype",
+    "version": "latest",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "protonplus",
+    "name": "ProtonPlus",
+    "desc": "Compatibility tool manager for Linux gaming",
+    "homepage": "https://protonplus.vysp3r.com/",
+    "version": "0.6.10",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "rscode",
+    "name": "RSCode",
+    "desc": "Code editor",
+    "homepage": "https://rscode.app/",
+    "version": "1.150.0.1",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "snug",
+    "name": "Snug",
+    "desc": "Virtual display manager for remote desktop from phones and tablets",
+    "homepage": "https://github.com/zephyr4123/snug",
+    "version": "2.16.3",
+    "detected_at": "2026-12-14T02:55:40.361274178Z"
   }
 ]
