@@ -3539,5 +3539,37 @@
     "homepage": "https://github.com/zephyr4123/snug",
     "version": "2.16.3",
     "detected_at": "2026-12-14T02:55:40.361274178Z"
+  },
+  {
+    "token": "dante-virtual-soundcard",
+    "name": "Dante Virtual Soundcard",
+    "desc": "Software audio interface for Dante audio networks",
+    "homepage": "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/",
+    "version": "4.5.2.3",
+    "detected_at": "2026-12-14T23:54:51.036801274Z"
+  },
+  {
+    "token": "dawn",
+    "name": "Dawn",
+    "desc": "Minecraft launcher and client",
+    "homepage": "https://dawn.gg/",
+    "version": "0.2.0.556",
+    "detected_at": "2026-12-14T23:54:51.036801274Z"
+  },
+  {
+    "token": "enviouswispr",
+    "name": "EnviousWispr",
+    "desc": "On-device voice dictation and meeting notes",
+    "homepage": "https://enviouswispr.com/",
+    "version": "2.6.3",
+    "detected_at": "2026-12-14T23:54:51.036801274Z"
+  },
+  {
+    "token": "meta-quest-virtual-display",
+    "name": "Meta Quest Virtual Display",
+    "desc": "Remote desktop companion app for Meta Quest headsets",
+    "homepage": "https://www.meta.com/quest/",
+    "version": "119.0.0.2.108,29606997835629038",
+    "detected_at": "2026-12-14T23:54:51.036801274Z"
   }
 ]

@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 14 Dec 2026 02:55:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:54:51 +0000</lastBuildDate>
+    <item>
+      <title>Dante Virtual Soundcard 4.5.2.3</title>
+      <link>https://formulae.brew.sh/cask/dante-virtual-soundcard</link>
+      <description>Software audio interface for Dante audio networks — https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/</description>
+      <guid isPermaLink="false">dante-virtual-soundcard@2026-12-14T23:54:51Z</guid>
+      <pubDate>Mon, 14 Dec 2026 23:54:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dawn 0.2.0.556</title>
+      <link>https://formulae.brew.sh/cask/dawn</link>
+      <description>Minecraft launcher and client — https://dawn.gg/</description>
+      <guid isPermaLink="false">dawn@2026-12-14T23:54:51Z</guid>
+      <pubDate>Mon, 14 Dec 2026 23:54:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>EnviousWispr 2.6.3</title>
+      <link>https://formulae.brew.sh/cask/enviouswispr</link>
+      <description>On-device voice dictation and meeting notes — https://enviouswispr.com/</description>
+      <guid isPermaLink="false">enviouswispr@2026-12-14T23:54:51Z</guid>
+      <pubDate>Mon, 14 Dec 2026 23:54:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meta Quest Virtual Display 119.0.0.2.108,29606997835629038</title>
+      <link>https://formulae.brew.sh/cask/meta-quest-virtual-display</link>
+      <description>Remote desktop companion app for Meta Quest headsets — https://www.meta.com/quest/</description>
+      <guid isPermaLink="false">meta-quest-virtual-display@2026-12-14T23:54:51Z</guid>
+      <pubDate>Mon, 14 Dec 2026 23:54:51 +0000</pubDate>
+    </item>
     <item>
       <title>Google Sans Gurage latest</title>
       <link>https://formulae.brew.sh/cask/font-google-sans-gurage</link>
@@ -676,34 +704,6 @@
       <description>Git client — https://www.smartgit.dev/</description>
       <guid isPermaLink="false">smartgit@preview@2026-11-21T13:53:58Z</guid>
       <pubDate>Sat, 21 Nov 2026 13:53:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>JellyBox 2.12.0</title>
-      <link>https://formulae.brew.sh/cask/jellybox</link>
-      <description>Music player for Jellyfin, Navidrome and Emby servers — https://jellybox.app/</description>
-      <guid isPermaLink="false">jellybox@2026-11-21T04:48:32Z</guid>
-      <pubDate>Sat, 21 Nov 2026 04:48:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>HyprMac 0.25.1</title>
-      <link>https://formulae.brew.sh/cask/hyprmac</link>
-      <description>Tiling window manager — https://hyprmac.app/</description>
-      <guid isPermaLink="false">hyprmac@2026-11-20T23:29:15Z</guid>
-      <pubDate>Fri, 20 Nov 2026 23:29:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>SuperTab 1.2.2</title>
-      <link>https://formulae.brew.sh/cask/supertab</link>
-      <description>Switcher panel for apps, windows, clipboard history and files — https://noteifyapp.com/supertab/</description>
-      <guid isPermaLink="false">supertab@2026-11-20T23:29:15Z</guid>
-      <pubDate>Fri, 20 Nov 2026 23:29:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>ChunkFive latest</title>
-      <link>https://formulae.brew.sh/cask/font-chunkfive</link>
-      <description>— https://www.theleagueofmoveabletype.com/chunk</description>
-      <guid isPermaLink="false">font-chunkfive@2026-11-20T00:00:35Z</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:35 +0000</pubDate>
     </item>
   </channel>
 </rss>
