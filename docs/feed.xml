@@ -4,7 +4,21 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:16:05 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:35:35 +0000</lastBuildDate>
+    <item>
+      <title>Backglow 1.2.2</title>
+      <link>https://formulae.brew.sh/cask/backglow</link>
+      <description>Menu bar app to control the glowing logo on the MacBook Pro — https://backglow.app/</description>
+      <guid isPermaLink="false">backglow@2026-12-16T20:35:35Z</guid>
+      <pubDate>Wed, 16 Dec 2026 20:35:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Editroom 1.3.7</title>
+      <link>https://formulae.brew.sh/cask/editroom</link>
+      <description>Video editor — https://robbietilton.com/editroom</description>
+      <guid isPermaLink="false">editroom@2026-12-16T20:35:35Z</guid>
+      <pubDate>Wed, 16 Dec 2026 20:35:35 +0000</pubDate>
+    </item>
     <item>
       <title>Auracle for X-Series 2.6.0</title>
       <link>https://formulae.brew.sh/cask/auracle-x</link>
@@ -690,20 +704,6 @@
       <description>Tiling window manager — https://anoma.ly/spaceman/</description>
       <guid isPermaLink="false">anomaly-spaceman@2026-11-25T16:27:54Z</guid>
       <pubDate>Wed, 25 Nov 2026 16:27:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Layout Department 0.9.1</title>
-      <link>https://formulae.brew.sh/cask/layout-department</link>
-      <description>Imposition software for laying out books, zines and booklets from PDFs — https://layoutdepartment.com/</description>
-      <guid isPermaLink="false">layout-department@2026-11-25T01:45:02Z</guid>
-      <pubDate>Wed, 25 Nov 2026 01:45:02 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft Copilot 158.0.4370.33,aebe7225-40e8-4c6e-a6ae-0a98c6b2c713</title>
-      <link>https://formulae.brew.sh/cask/microsoft-copilot</link>
-      <description>AI assistant — https://www.microsoft.com/en-us/copilot/download-copilot-app</description>
-      <guid isPermaLink="false">microsoft-copilot@2026-11-24T16:42:49Z</guid>
-      <pubDate>Tue, 24 Nov 2026 16:42:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
