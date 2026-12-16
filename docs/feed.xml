@@ -4,7 +4,49 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 15 Dec 2026 17:39:07 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:16:05 +0000</lastBuildDate>
+    <item>
+      <title>Auracle for X-Series 2.6.0</title>
+      <link>https://formulae.brew.sh/cask/auracle-x</link>
+      <description>Control iConnectivity Audio Devices — https://www.iconnectivity.com/auracle-x-series</description>
+      <guid isPermaLink="false">auracle-x@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>AutoClip Desktop 1.7.6</title>
+      <link>https://formulae.brew.sh/cask/autoclip</link>
+      <description>Create video highlights and compilations with AI — https://autoclip.tv/</description>
+      <guid isPermaLink="false">autoclip@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Decimator USB Control Panel 3.0.6</title>
+      <link>https://formulae.brew.sh/cask/decimator-ucp</link>
+      <description>Utility to control and update Decimator Converters — https://decimator.com/</description>
+      <guid isPermaLink="false">decimator-ucp@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>ENTTEC Emu 26.04.17.5</title>
+      <link>https://formulae.brew.sh/cask/enttec-emu</link>
+      <description>Set up and manage ENTTEC DMX devices — https://www.enttec.com.au/product/dmx-lighting-control-software/emu-sound-to-light-controller/</description>
+      <guid isPermaLink="false">enttec-emu@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kettu 0.1.72</title>
+      <link>https://formulae.brew.sh/cask/kettu</link>
+      <description>Workspace for running multiple coding agents side by side — https://www.kettu.sh/</description>
+      <guid isPermaLink="false">kettu@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>TallyArbiter 3.5.0</title>
+      <link>https://formulae.brew.sh/cask/tally-arbiter</link>
+      <description>Camera tally light system — https://www.tallyarbiter.com/</description>
+      <guid isPermaLink="false">tally-arbiter@2026-12-16T08:16:05Z</guid>
+      <pubDate>Wed, 16 Dec 2026 08:16:05 +0000</pubDate>
+    </item>
     <item>
       <title>Chatterfly 1.0.15.13650,2026120423</title>
       <link>https://formulae.brew.sh/cask/chatterfly</link>
@@ -662,48 +704,6 @@
       <description>AI assistant — https://www.microsoft.com/en-us/copilot/download-copilot-app</description>
       <guid isPermaLink="false">microsoft-copilot@2026-11-24T16:42:49Z</guid>
       <pubDate>Tue, 24 Nov 2026 16:42:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Passenger 0.4.3</title>
-      <link>https://formulae.brew.sh/cask/passenger-ide</link>
-      <description>IDE for C# and .NET — https://passenger-ide.net/</description>
-      <guid isPermaLink="false">passenger-ide@2026-11-24T16:42:49Z</guid>
-      <pubDate>Tue, 24 Nov 2026 16:42:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tactile 1.1.5</title>
-      <link>https://formulae.brew.sh/cask/tactile</link>
-      <description>System-wide haptic feedback for Force Touch trackpads — https://tactile.masn.studio/</description>
-      <guid isPermaLink="false">tactile@2026-11-24T16:42:49Z</guid>
-      <pubDate>Tue, 24 Nov 2026 16:42:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dimble 0.4.0</title>
-      <link>https://formulae.brew.sh/cask/dimble</link>
-      <description>Menu bar manager — https://dimble.fif7y.com/</description>
-      <guid isPermaLink="false">dimble@2026-11-24T03:37:28Z</guid>
-      <pubDate>Tue, 24 Nov 2026 03:37:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ladybird 2026.47.7</title>
-      <link>https://formulae.brew.sh/cask/ladybird</link>
-      <description>Web browser — https://ladybird.org/</description>
-      <guid isPermaLink="false">ladybird@2026-11-24T03:37:28Z</guid>
-      <pubDate>Tue, 24 Nov 2026 03:37:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>CodeQL Bundle 2.27.5</title>
-      <link>https://formulae.brew.sh/cask/codeql-bundle</link>
-      <description>Semantic code analysis engine with precompiled standard query packs — https://codeql.github.com/</description>
-      <guid isPermaLink="false">codeql-bundle@2026-11-23T16:51:25Z</guid>
-      <pubDate>Mon, 23 Nov 2026 16:51:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>VelaTerm 0.3.5</title>
-      <link>https://formulae.brew.sh/cask/velaterm</link>
-      <description>Terminal multiplexer and agentic development environment for AI coding agents — https://velaterm.com/</description>
-      <guid isPermaLink="false">velaterm@2026-11-23T16:51:25Z</guid>
-      <pubDate>Mon, 23 Nov 2026 16:51:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
