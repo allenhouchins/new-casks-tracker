@@ -3691,5 +3691,13 @@
     "homepage": "https://suzuri.ai/",
     "version": "0.8.2",
     "detected_at": "2026-12-17T03:55:00.34911652Z"
+  },
+  {
+    "token": "vmpal",
+    "name": "VMPal",
+    "desc": "Virtual machine manager",
+    "homepage": "https://vmpal.com/",
+    "version": "0.136",
+    "detected_at": "2026-12-17T12:05:01.010126101Z"
   }
 ]
