@@ -3699,5 +3699,21 @@
     "homepage": "https://vmpal.com/",
     "version": "0.136",
     "detected_at": "2026-12-17T12:05:01.010126101Z"
+  },
+  {
+    "token": "raycast-agents",
+    "name": "Raycast Agents",
+    "desc": "Client for AI coding agents",
+    "homepage": "https://www.raycast.com/agents",
+    "version": "0.12.1.0,55396878ca5",
+    "detected_at": "2026-12-18T17:06:12.147517898Z"
+  },
+  {
+    "token": "studiolink",
+    "name": "Studio Link Standalone",
+    "desc": "SIP application to create high quality Audio over IP (AoIP) connections",
+    "homepage": "https://studio-link.de/",
+    "version": "26.11.0",
+    "detected_at": "2026-12-18T17:06:12.147517898Z"
   }
 ]
