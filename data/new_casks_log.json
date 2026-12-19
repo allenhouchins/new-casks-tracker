@@ -3723,5 +3723,13 @@
     "homepage": "https://handy.msty.ai/",
     "version": "1.0.7,137",
     "detected_at": "2026-12-19T03:06:43.459185812Z"
+  },
+  {
+    "token": "chatcut",
+    "name": "ChatCut",
+    "desc": "Video editor controlled through chat",
+    "homepage": "https://chatcut.io/",
+    "version": "0.12.23",
+    "detected_at": "2026-12-19T11:14:10.685644941Z"
   }
 ]
