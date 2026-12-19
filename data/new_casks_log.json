@@ -3715,5 +3715,13 @@
     "homepage": "https://studio-link.de/",
     "version": "26.11.0",
     "detected_at": "2026-12-18T17:06:12.147517898Z"
+  },
+  {
+    "token": "msty-handy",
+    "name": "Msty Handy",
+    "desc": "Collection of offline utilities",
+    "homepage": "https://handy.msty.ai/",
+    "version": "1.0.7,137",
+    "detected_at": "2026-12-19T03:06:43.459185812Z"
   }
 ]

@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:26:06 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 03:06:43 +0000</lastBuildDate>
+    <item>
+      <title>Msty Handy 1.0.7,137</title>
+      <link>https://formulae.brew.sh/cask/msty-handy</link>
+      <description>Collection of offline utilities — https://handy.msty.ai/</description>
+      <guid isPermaLink="false">msty-handy@2026-12-19T03:06:43Z</guid>
+      <pubDate>Sat, 19 Dec 2026 03:06:43 +0000</pubDate>
+    </item>
     <item>
       <title>Raycast Agents 0.12.1.0,55396878ca5</title>
       <link>https://formulae.brew.sh/cask/raycast-agents</link>
@@ -697,13 +704,6 @@
       <description>Server and command-line interface for T3 Code — https://t3.codes/</description>
       <guid isPermaLink="false">t3-code-cli@2026-11-29T14:45:17Z</guid>
       <pubDate>Sun, 29 Nov 2026 14:45:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cal Sans Text UI latest</title>
-      <link>https://formulae.brew.sh/cask/font-cal-sans-text-ui</link>
-      <description>— https://github.com/calcom/sans</description>
-      <guid isPermaLink="false">font-cal-sans-text-ui@2026-11-29T04:38:36Z</guid>
-      <pubDate>Sun, 29 Nov 2026 04:38:36 +0000</pubDate>
     </item>
   </channel>
 </rss>
