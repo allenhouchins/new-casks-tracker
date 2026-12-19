@@ -3731,5 +3731,13 @@
     "homepage": "https://chatcut.io/",
     "version": "0.12.23",
     "detected_at": "2026-12-19T11:14:10.685644941Z"
+  },
+  {
+    "token": "strata-files",
+    "name": "Strata Files",
+    "desc": "Dual-pane file manager",
+    "homepage": "https://stratafiles.app/",
+    "version": "0.9.1",
+    "detected_at": "2026-12-19T20:42:54.225406241Z"
   }
 ]
