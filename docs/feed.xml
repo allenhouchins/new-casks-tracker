@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 20 Dec 2026 02:51:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:23:29 +0000</lastBuildDate>
+    <item>
+      <title>Darkline 1.2.0</title>
+      <link>https://formulae.brew.sh/cask/darkline</link>
+      <description>PDF reader and editor — https://anoma.ly/darkline/</description>
+      <guid isPermaLink="false">darkline@2026-12-20T11:23:29Z</guid>
+      <pubDate>Sun, 20 Dec 2026 11:23:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>DriveCraft 0.28.0</title>
+      <link>https://formulae.brew.sh/cask/drivecraft</link>
+      <description>Sync client for OneDrive, Dropbox, Box and other cloud storage services — https://drivecraft.fabrizioballiano.com/</description>
+      <guid isPermaLink="false">drivecraft@2026-12-20T11:23:29Z</guid>
+      <pubDate>Sun, 20 Dec 2026 11:23:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parallel Code 6.0.1</title>
+      <link>https://formulae.brew.sh/cask/parallel-code</link>
+      <description>Workspace for running coding agents in parallel git worktrees — https://parallelcode.app/</description>
+      <guid isPermaLink="false">parallel-code@2026-12-20T11:23:29Z</guid>
+      <pubDate>Sun, 20 Dec 2026 11:23:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Patchy 1.57</title>
+      <link>https://formulae.brew.sh/cask/patchy</link>
+      <description>Layered image editor — https://github.com/SethRobinson/Patchy</description>
+      <guid isPermaLink="false">patchy@2026-12-20T11:23:29Z</guid>
+      <pubDate>Sun, 20 Dec 2026 11:23:29 +0000</pubDate>
+    </item>
     <item>
       <title>Strata Files 0.9.1</title>
       <link>https://formulae.brew.sh/cask/strata-files</link>
@@ -676,34 +704,6 @@
       <description>Node-based procedural material designer — https://getartcraft.com/apps/materialcraft</description>
       <guid isPermaLink="false">materialcraft@2026-11-30T17:47:49Z</guid>
       <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>TextureCraft 0.6.1</title>
-      <link>https://formulae.brew.sh/cask/texturecraft</link>
-      <description>3D texture painting tool — https://github.com/storytold/texturecraft</description>
-      <guid isPermaLink="false">texturecraft@2026-11-30T17:47:49Z</guid>
-      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Floodtide 1.6.5</title>
-      <link>https://formulae.brew.sh/cask/floodtide</link>
-      <description>Find and install updates for installed applications — https://bhopstudio.com/floodtide</description>
-      <guid isPermaLink="false">floodtide@2026-11-30T05:08:58Z</guid>
-      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>greycard 0.13.1</title>
-      <link>https://formulae.brew.sh/cask/greycard</link>
-      <description>Raw photo editor — https://greycard.org/</description>
-      <guid isPermaLink="false">greycard@2026-11-30T05:08:58Z</guid>
-      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>LocalSR 0.6.3-beta</title>
-      <link>https://formulae.brew.sh/cask/localsr</link>
-      <description>Offline image and video upscaler — https://localsr.com/</description>
-      <guid isPermaLink="false">localsr@2026-11-30T05:08:58Z</guid>
-      <pubDate>Mon, 30 Nov 2026 05:08:58 +0000</pubDate>
     </item>
   </channel>
 </rss>

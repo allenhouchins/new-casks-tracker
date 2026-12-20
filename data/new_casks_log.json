@@ -3739,5 +3739,37 @@
     "homepage": "https://stratafiles.app/",
     "version": "0.9.1",
     "detected_at": "2026-12-19T20:42:54.225406241Z"
+  },
+  {
+    "token": "darkline",
+    "name": "Darkline",
+    "desc": "PDF reader and editor",
+    "homepage": "https://anoma.ly/darkline/",
+    "version": "1.2.0",
+    "detected_at": "2026-12-20T11:23:29.74199563Z"
+  },
+  {
+    "token": "drivecraft",
+    "name": "DriveCraft",
+    "desc": "Sync client for OneDrive, Dropbox, Box and other cloud storage services",
+    "homepage": "https://drivecraft.fabrizioballiano.com/",
+    "version": "0.28.0",
+    "detected_at": "2026-12-20T11:23:29.74199563Z"
+  },
+  {
+    "token": "parallel-code",
+    "name": "Parallel Code",
+    "desc": "Workspace for running coding agents in parallel git worktrees",
+    "homepage": "https://parallelcode.app/",
+    "version": "6.0.1",
+    "detected_at": "2026-12-20T11:23:29.74199563Z"
+  },
+  {
+    "token": "patchy",
+    "name": "Patchy",
+    "desc": "Layered image editor",
+    "homepage": "https://github.com/SethRobinson/Patchy",
+    "version": "1.57",
+    "detected_at": "2026-12-20T11:23:29.74199563Z"
   }
 ]
