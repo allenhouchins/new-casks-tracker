@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 20 Dec 2026 11:23:29 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:31:30 +0000</lastBuildDate>
+    <item>
+      <title>DiffCode 0.39.0</title>
+      <link>https://formulae.brew.sh/cask/diffcode</link>
+      <description>Git diff viewer and commit tool — https://ihou.github.io/DiffCode/</description>
+      <guid isPermaLink="false">diffcode@2026-12-20T16:31:30Z</guid>
+      <pubDate>Sun, 20 Dec 2026 16:31:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Phosphene 5.1.0</title>
+      <link>https://formulae.brew.sh/cask/mrbizarro-phosphene</link>
+      <description>AI video, image, speech and music generator — https://phosphene.video/</description>
+      <guid isPermaLink="false">mrbizarro-phosphene@2026-12-20T16:31:30Z</guid>
+      <pubDate>Sun, 20 Dec 2026 16:31:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Tauon 15.2.0</title>
+      <link>https://formulae.brew.sh/cask/tauon</link>
+      <description>Music player — https://tauonmusicbox.rocks/</description>
+      <guid isPermaLink="false">tauon@2026-12-20T16:31:30Z</guid>
+      <pubDate>Sun, 20 Dec 2026 16:31:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Yab 0.63.0,202612181321</title>
+      <link>https://formulae.brew.sh/cask/yab</link>
+      <description>Web browser with built-in AI agents — https://yetanotherbrowser.com/</description>
+      <guid isPermaLink="false">yab@2026-12-20T16:31:30Z</guid>
+      <pubDate>Sun, 20 Dec 2026 16:31:30 +0000</pubDate>
+    </item>
     <item>
       <title>Darkline 1.2.0</title>
       <link>https://formulae.brew.sh/cask/darkline</link>
@@ -676,34 +704,6 @@
       <description>Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files — https://igor.works/tabletist/</description>
       <guid isPermaLink="false">tabletist@2026-12-01T08:07:47Z</guid>
       <pubDate>Tue, 01 Dec 2026 08:07:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>AniCraft 0.3.0</title>
-      <link>https://formulae.brew.sh/cask/anicraft</link>
-      <description>2D animation editor — https://github.com/storytold/anicraft</description>
-      <guid isPermaLink="false">anicraft@2026-11-30T17:47:49Z</guid>
-      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Bambu Suite 01.06.00.00,20261103_165339_121</title>
-      <link>https://formulae.brew.sh/cask/bambusuite</link>
-      <description>Software for laser cutting, blade cutting and pen drawing — https://bambulab.com/en/download/suite</description>
-      <guid isPermaLink="false">bambusuite@2026-11-30T17:47:49Z</guid>
-      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>BibiGPT 4.843.0</title>
-      <link>https://formulae.brew.sh/cask/bibigpt</link>
-      <description>AI video and audio summariser — https://bibigpt.co/</description>
-      <guid isPermaLink="false">bibigpt@2026-11-30T17:47:49Z</guid>
-      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>MaterialCraft 0.4.1</title>
-      <link>https://formulae.brew.sh/cask/materialcraft</link>
-      <description>Node-based procedural material designer — https://getartcraft.com/apps/materialcraft</description>
-      <guid isPermaLink="false">materialcraft@2026-11-30T17:47:49Z</guid>
-      <pubDate>Mon, 30 Nov 2026 17:47:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
