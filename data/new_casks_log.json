@@ -3835,5 +3835,37 @@
     "homepage": "https://myagents.io/",
     "version": "0.6.3",
     "detected_at": "2026-12-21T03:08:31.432408725Z"
+  },
+  {
+    "token": "crossdesk",
+    "name": "CrossDesk",
+    "desc": "Remote desktop software",
+    "homepage": "https://www.crossdesk.cn/",
+    "version": "1.7.13,20261221,4",
+    "detected_at": "2026-12-21T13:49:43.687626589Z"
+  },
+  {
+    "token": "dbcode",
+    "name": "DBCode",
+    "desc": "Database client for SQL and NoSQL databases",
+    "homepage": "https://dbcode.io/",
+    "version": "1.41.0",
+    "detected_at": "2026-12-21T13:49:43.687626589Z"
+  },
+  {
+    "token": "op-studio",
+    "name": "OP Studio",
+    "desc": "Vector design, prototyping and 3D modelling tool",
+    "homepage": "https://op.zseven.tech/",
+    "version": "0.10.0",
+    "detected_at": "2026-12-21T13:49:43.687626589Z"
+  },
+  {
+    "token": "stencil-tern",
+    "name": "Tern",
+    "desc": "Terminal emulator",
+    "homepage": "https://stencil.so/tern",
+    "version": "1.0.1,20261220-234644-5803524",
+    "detected_at": "2026-12-21T13:49:43.687626589Z"
   }
 ]
