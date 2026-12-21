@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 20 Dec 2026 20:55:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:08:31 +0000</lastBuildDate>
+    <item>
+      <title>Atomic Chat 2.7.3</title>
+      <link>https://formulae.brew.sh/cask/atomic-chat</link>
+      <description>Chat client and local inference server for large language models — https://atomic.chat/</description>
+      <guid isPermaLink="false">atomic-chat@2026-12-21T03:08:31Z</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Crypt 0.2.2,cb19452be727ac024d69b2cec85599d3a52b3cceee64fe309dfda1861f3374c5</title>
+      <link>https://formulae.brew.sh/cask/crypt</link>
+      <description>Email client — https://anoma.ly/crypt/</description>
+      <guid isPermaLink="false">crypt@2026-12-21T03:08:31Z</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>EasyEDA Pro 4.1.128</title>
+      <link>https://formulae.brew.sh/cask/easyeda-pro</link>
+      <description>PCB and schematic design tool — https://pro.easyeda.com/</description>
+      <guid isPermaLink="false">easyeda-pro@2026-12-21T03:08:31Z</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>MyAgents 0.6.3</title>
+      <link>https://formulae.brew.sh/cask/myagents</link>
+      <description>AI assistant and task automation workbench — https://myagents.io/</description>
+      <guid isPermaLink="false">myagents@2026-12-21T03:08:31Z</guid>
+      <pubDate>Mon, 21 Dec 2026 03:08:31 +0000</pubDate>
+    </item>
     <item>
       <title>DiffCode 0.39.0</title>
       <link>https://formulae.brew.sh/cask/diffcode</link>
@@ -676,34 +704,6 @@
       <description>Disk cleaner that quarantines files before deleting them — https://pruneo.app/</description>
       <guid isPermaLink="false">pruneo@2026-12-02T09:45:59Z</guid>
       <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>TinyHand 1.1.0</title>
-      <link>https://formulae.brew.sh/cask/tinyhand</link>
-      <description>Hand on a stick for pointing at things on the screen — https://tinyhand.app/</description>
-      <guid isPermaLink="false">tinyhand@2026-12-02T09:45:59Z</guid>
-      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>WordPress Studio 2.4.0,27047</title>
-      <link>https://formulae.brew.sh/cask/wordpress-studio</link>
-      <description>WordPress local development environment — https://wordpress.studio/</description>
-      <guid isPermaLink="false">wordpress-studio@2026-12-02T09:45:59Z</guid>
-      <pubDate>Wed, 02 Dec 2026 09:45:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Avec 1.0.1</title>
-      <link>https://formulae.brew.sh/cask/avec</link>
-      <description>Email client for Gmail — https://www.avec.ai/</description>
-      <guid isPermaLink="false">avec@2026-12-01T08:07:47Z</guid>
-      <pubDate>Tue, 01 Dec 2026 08:07:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Tabletist 0.8.0</title>
-      <link>https://formulae.brew.sh/cask/tabletist</link>
-      <description>Database client for PostgreSQL, MySQL, SQLite, BigQuery and data files — https://igor.works/tabletist/</description>
-      <guid isPermaLink="false">tabletist@2026-12-01T08:07:47Z</guid>
-      <pubDate>Tue, 01 Dec 2026 08:07:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
