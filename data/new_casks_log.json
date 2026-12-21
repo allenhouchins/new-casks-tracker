@@ -3867,5 +3867,13 @@
     "homepage": "https://stencil.so/tern",
     "version": "1.0.1,20261220-234644-5803524",
     "detected_at": "2026-12-21T13:49:43.687626589Z"
+  },
+  {
+    "token": "fenn",
+    "name": "Fenn",
+    "desc": "File manager",
+    "homepage": "https://www.usefenn.com/",
+    "version": "1.4.1",
+    "detected_at": "2026-12-21T23:54:56.501417713Z"
   }
 ]

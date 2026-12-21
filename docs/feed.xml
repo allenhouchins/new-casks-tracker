@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 21 Dec 2026 13:49:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:54:56 +0000</lastBuildDate>
+    <item>
+      <title>Fenn 1.4.1</title>
+      <link>https://formulae.brew.sh/cask/fenn</link>
+      <description>File manager — https://www.usefenn.com/</description>
+      <guid isPermaLink="false">fenn@2026-12-21T23:54:56Z</guid>
+      <pubDate>Mon, 21 Dec 2026 23:54:56 +0000</pubDate>
+    </item>
     <item>
       <title>CrossDesk 1.7.13,20261221,4</title>
       <link>https://formulae.brew.sh/cask/crossdesk</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/craft-anything</link>
       <description>Reverse-engineering and app rebuilding tool — https://getartcraft.com/apps/craft-anything</description>
       <guid isPermaLink="false">craft-anything@2026-12-03T14:08:01Z</guid>
-      <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Network Share Mounter 4.2.2</title>
-      <link>https://formulae.brew.sh/cask/network-share-mounter</link>
-      <description>Automatically mounts SMB, AFP, and WebDAV network shares — https://www.nsm.faumac.rrze.de/</description>
-      <guid isPermaLink="false">network-share-mounter@2026-12-03T14:08:01Z</guid>
       <pubDate>Thu, 03 Dec 2026 14:08:01 +0000</pubDate>
     </item>
   </channel>
