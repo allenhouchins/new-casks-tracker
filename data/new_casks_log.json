@@ -3891,5 +3891,53 @@
     "homepage": "https://github.com/Epistates/MCPSafari",
     "version": "0.5.0",
     "detected_at": "2026-12-22T04:52:21.670999216Z"
+  },
+  {
+    "token": "betterwispr",
+    "name": "BetterWispr",
+    "desc": "Voice dictation and meeting notes",
+    "homepage": "https://betterwispr.com/",
+    "version": "0.1.6",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
+  },
+  {
+    "token": "doubao-cli",
+    "name": "Doubao CLI",
+    "desc": "Command-line interface for Doubao AI",
+    "homepage": "https://www.doubao.com/work/docs/zh-cn/doubao-cli",
+    "version": "2.41.1",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
+  },
+  {
+    "token": "gp-connect",
+    "name": "GP Connect",
+    "desc": "Unofficial GlobalProtect VPN client",
+    "homepage": "https://gpgui.com/",
+    "version": "3.8.0",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
+  },
+  {
+    "token": "magnitude",
+    "name": "Magnitude",
+    "desc": "AI inference engine",
+    "homepage": "https://magnitude.dev/",
+    "version": "0.3.47",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
+  },
+  {
+    "token": "pi-roam",
+    "name": "Pi Roam",
+    "desc": "Shared workspace for AI agents",
+    "homepage": "https://pi.dev/roam",
+    "version": "1.10.0,202612211633",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
+  },
+  {
+    "token": "removemacai",
+    "name": "RemoveMacAI",
+    "desc": "Turns off Apple Intelligence and removes its models",
+    "homepage": "https://github.com/omlahore/RemoveMacAI",
+    "version": "1.5.0",
+    "detected_at": "2026-12-22T13:11:39.01757979Z"
   }
 ]

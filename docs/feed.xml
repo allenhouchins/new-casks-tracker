@@ -4,7 +4,49 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 22 Dec 2026 04:52:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:11:39 +0000</lastBuildDate>
+    <item>
+      <title>BetterWispr 0.1.6</title>
+      <link>https://formulae.brew.sh/cask/betterwispr</link>
+      <description>Voice dictation and meeting notes — https://betterwispr.com/</description>
+      <guid isPermaLink="false">betterwispr@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Doubao CLI 2.41.1</title>
+      <link>https://formulae.brew.sh/cask/doubao-cli</link>
+      <description>Command-line interface for Doubao AI — https://www.doubao.com/work/docs/zh-cn/doubao-cli</description>
+      <guid isPermaLink="false">doubao-cli@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>GP Connect 3.8.0</title>
+      <link>https://formulae.brew.sh/cask/gp-connect</link>
+      <description>Unofficial GlobalProtect VPN client — https://gpgui.com/</description>
+      <guid isPermaLink="false">gp-connect@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Magnitude 0.3.47</title>
+      <link>https://formulae.brew.sh/cask/magnitude</link>
+      <description>AI inference engine — https://magnitude.dev/</description>
+      <guid isPermaLink="false">magnitude@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pi Roam 1.10.0,202612211633</title>
+      <link>https://formulae.brew.sh/cask/pi-roam</link>
+      <description>Shared workspace for AI agents — https://pi.dev/roam</description>
+      <guid isPermaLink="false">pi-roam@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>RemoveMacAI 1.5.0</title>
+      <link>https://formulae.brew.sh/cask/removemacai</link>
+      <description>Turns off Apple Intelligence and removes its models — https://github.com/omlahore/RemoveMacAI</description>
+      <guid isPermaLink="false">removemacai@2026-12-22T13:11:39Z</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 +0000</pubDate>
+    </item>
     <item>
       <title>Hermes Conduit 1.2.3</title>
       <link>https://formulae.brew.sh/cask/hermes-conduit</link>
@@ -662,48 +704,6 @@
       <description>Notepad calculator — https://numara.io/</description>
       <guid isPermaLink="false">numara@2026-12-04T20:05:01Z</guid>
       <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>OxideTerm 2.5.0</title>
-      <link>https://formulae.brew.sh/cask/oxideterm</link>
-      <description>SSH client and terminal emulator — https://oxideterm.app/</description>
-      <guid isPermaLink="false">oxideterm@2026-12-04T20:05:01Z</guid>
-      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quiet 0.2.1</title>
-      <link>https://formulae.brew.sh/cask/quiet-md</link>
-      <description>Markdown editor — https://quiet.md/</description>
-      <guid isPermaLink="false">quiet-md@2026-12-04T20:05:01Z</guid>
-      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rex 1.0.1,2285</title>
-      <link>https://formulae.brew.sh/cask/rex-app@snapshot</link>
-      <description>Terminal multiplexer with persistent sessions — https://www.superlogical.com/rex</description>
-      <guid isPermaLink="false">rex-app@snapshot@2026-12-04T20:05:01Z</guid>
-      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scape 0.61.1333</title>
-      <link>https://formulae.brew.sh/cask/scape</link>
-      <description>Email client with an AI assistant — https://scape.app/</description>
-      <guid isPermaLink="false">scape@2026-12-04T20:05:01Z</guid>
-      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Snowflake ODBC Driver 4.4.0</title>
-      <link>https://formulae.brew.sh/cask/snowflake-odbc</link>
-      <description>ODBC driver for connecting to Snowflake — https://docs.snowflake.com/en/developer-guide/odbc/odbc</description>
-      <guid isPermaLink="false">snowflake-odbc@2026-12-04T20:05:01Z</guid>
-      <pubDate>Fri, 04 Dec 2026 20:05:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rex 1.0.0,2275</title>
-      <link>https://formulae.brew.sh/cask/rex-app</link>
-      <description>Terminal multiplexer with persistent sessions — https://www.superlogical.com/rex</description>
-      <guid isPermaLink="false">rex-app@2026-12-04T09:23:32Z</guid>
-      <pubDate>Fri, 04 Dec 2026 09:23:32 +0000</pubDate>
     </item>
   </channel>
 </rss>
