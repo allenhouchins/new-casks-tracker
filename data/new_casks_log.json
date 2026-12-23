@@ -3955,5 +3955,29 @@
     "homepage": "https://www.paperweight.email/",
     "version": "1.2.1",
     "detected_at": "2026-12-22T22:38:13.328697828Z"
+  },
+  {
+    "token": "font-mengshen-serif",
+    "name": "Mengshen Serif",
+    "desc": "Chinese typeface with pinyin pronunciation guides",
+    "homepage": "https://github.com/21d4e/Mengshen-pinyin-font",
+    "version": "3.1.0",
+    "detected_at": "2026-12-23T04:01:28.588333745Z"
+  },
+  {
+    "token": "freebuff",
+    "name": "Freebuff",
+    "desc": "AI coding assistant",
+    "homepage": "https://freebuff.com/",
+    "version": "0.0.212",
+    "detected_at": "2026-12-23T04:01:28.588333745Z"
+  },
+  {
+    "token": "loopcraft",
+    "name": "LoopCraft",
+    "desc": "Music production studio and beat maker",
+    "homepage": "https://github.com/storytold/loopcraft",
+    "version": "0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1",
+    "detected_at": "2026-12-23T04:01:28.588333745Z"
   }
 ]
