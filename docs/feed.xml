@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Wed, 23 Dec 2026 22:25:19 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 04:07:55 +0000</lastBuildDate>
+    <item>
+      <title>NoMachine Player 10.3.10_1</title>
+      <link>https://formulae.brew.sh/cask/nomachine-player</link>
+      <description>Remote desktop software — https://www.nomachine.com/</description>
+      <guid isPermaLink="false">nomachine-player@2026-12-24T04:07:55Z</guid>
+      <pubDate>Thu, 24 Dec 2026 04:07:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>oMLX 0.8.9</title>
+      <link>https://formulae.brew.sh/cask/omlx</link>
+      <description>LLM inference server for Apple silicon — https://omlx.ai/</description>
+      <guid isPermaLink="false">omlx@2026-12-24T04:07:55Z</guid>
+      <pubDate>Thu, 24 Dec 2026 04:07:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Omni 0.23.2</title>
+      <link>https://formulae.brew.sh/cask/omni</link>
+      <description>Semantic file search — https://hanxiao.io/omni/</description>
+      <guid isPermaLink="false">omni@2026-12-24T04:07:55Z</guid>
+      <pubDate>Thu, 24 Dec 2026 04:07:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skyfall 0.3.1</title>
+      <link>https://formulae.brew.sh/cask/skyfall</link>
+      <description>Computer-use agent that runs on local models — https://skyfallmac.github.io/</description>
+      <guid isPermaLink="false">skyfall@2026-12-24T04:07:55Z</guid>
+      <pubDate>Thu, 24 Dec 2026 04:07:55 +0000</pubDate>
+    </item>
     <item>
       <title>Mengshen Serif 3.1.0</title>
       <link>https://formulae.brew.sh/cask/font-mengshen-serif</link>
@@ -676,34 +704,6 @@
       <description>AI assistant for research, writing and code review — https://openworker.com/</description>
       <guid isPermaLink="false">openworker@2026-12-07T17:53:32Z</guid>
       <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yosei 0.9.29</title>
-      <link>https://formulae.brew.sh/cask/yosei</link>
-      <description>Remote desktop server — https://yosei.app/</description>
-      <guid isPermaLink="false">yosei@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Foqos 0.1.7</title>
-      <link>https://formulae.brew.sh/cask/foqos</link>
-      <description>Website blocker synced with the Foqos iPhone app — https://www.foqos.app/mac.html</description>
-      <guid isPermaLink="false">foqos@2026-12-06T23:44:45Z</guid>
-      <pubDate>Sun, 06 Dec 2026 23:44:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cra 0.1.64</title>
-      <link>https://formulae.brew.sh/cask/cra</link>
-      <description>Chromium-based web browser — https://crabrowser.app/</description>
-      <guid isPermaLink="false">cra@2026-12-05T14:54:43Z</guid>
-      <pubDate>Sat, 05 Dec 2026 14:54:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kiri 0.3.0</title>
-      <link>https://formulae.brew.sh/cask/kiri</link>
-      <description>Container runtime that runs Docker images in a Linux VM — https://runkiri.com/</description>
-      <guid isPermaLink="false">kiri@2026-12-05T14:54:43Z</guid>
-      <pubDate>Sat, 05 Dec 2026 14:54:43 +0000</pubDate>
     </item>
   </channel>
 </rss>

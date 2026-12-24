@@ -3979,5 +3979,37 @@
     "homepage": "https://github.com/storytold/loopcraft",
     "version": "0.1.1-nightly.20261222.51132855598.1.g7c926f247ac1",
     "detected_at": "2026-12-23T04:01:28.588333745Z"
+  },
+  {
+    "token": "nomachine-player",
+    "name": "NoMachine Player",
+    "desc": "Remote desktop software",
+    "homepage": "https://www.nomachine.com/",
+    "version": "10.3.10_1",
+    "detected_at": "2026-12-24T04:07:55.684333267Z"
+  },
+  {
+    "token": "omlx",
+    "name": "oMLX",
+    "desc": "LLM inference server for Apple silicon",
+    "homepage": "https://omlx.ai/",
+    "version": "0.8.9",
+    "detected_at": "2026-12-24T04:07:55.684333267Z"
+  },
+  {
+    "token": "omni",
+    "name": "Omni",
+    "desc": "Semantic file search",
+    "homepage": "https://hanxiao.io/omni/",
+    "version": "0.23.2",
+    "detected_at": "2026-12-24T04:07:55.684333267Z"
+  },
+  {
+    "token": "skyfall",
+    "name": "Skyfall",
+    "desc": "Computer-use agent that runs on local models",
+    "homepage": "https://skyfallmac.github.io/",
+    "version": "0.3.1",
+    "detected_at": "2026-12-24T04:07:55.684333267Z"
   }
 ]
