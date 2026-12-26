@@ -4011,5 +4011,37 @@
     "homepage": "https://skyfallmac.github.io/",
     "version": "0.3.1",
     "detected_at": "2026-12-24T04:07:55.684333267Z"
+  },
+  {
+    "token": "druva-insync",
+    "name": "Druva inSync",
+    "desc": "Endpoint backup client",
+    "homepage": "https://www.druva.com/",
+    "version": "8.2.1,111006",
+    "detected_at": "2026-12-26T21:13:31.514914573Z"
+  },
+  {
+    "token": "empryo",
+    "name": "Empryo",
+    "desc": "AI coding agent",
+    "homepage": "https://empryo.com/",
+    "version": "4.2.2",
+    "detected_at": "2026-12-26T21:13:31.514914573Z"
+  },
+  {
+    "token": "githalo",
+    "name": "GitHalo",
+    "desc": "Git client for multi-repository projects",
+    "homepage": "https://github.com/chobitsX/githalo",
+    "version": "0.10.20",
+    "detected_at": "2026-12-26T21:13:31.514914573Z"
+  },
+  {
+    "token": "rooftop",
+    "name": "Rooftop",
+    "desc": "Voice chat and screen sharing",
+    "homepage": "https://rooftop.gg/",
+    "version": "3581.0.0",
+    "detected_at": "2026-12-26T21:13:31.514914573Z"
   }
 ]

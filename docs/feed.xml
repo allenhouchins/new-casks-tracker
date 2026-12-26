@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:07:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:13:31 +0000</lastBuildDate>
+    <item>
+      <title>Druva inSync 8.2.1,111006</title>
+      <link>https://formulae.brew.sh/cask/druva-insync</link>
+      <description>Endpoint backup client — https://www.druva.com/</description>
+      <guid isPermaLink="false">druva-insync@2026-12-26T21:13:31Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:13:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Empryo 4.2.2</title>
+      <link>https://formulae.brew.sh/cask/empryo</link>
+      <description>AI coding agent — https://empryo.com/</description>
+      <guid isPermaLink="false">empryo@2026-12-26T21:13:31Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:13:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>GitHalo 0.10.20</title>
+      <link>https://formulae.brew.sh/cask/githalo</link>
+      <description>Git client for multi-repository projects — https://github.com/chobitsX/githalo</description>
+      <guid isPermaLink="false">githalo@2026-12-26T21:13:31Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:13:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rooftop 3581.0.0</title>
+      <link>https://formulae.brew.sh/cask/rooftop</link>
+      <description>Voice chat and screen sharing — https://rooftop.gg/</description>
+      <guid isPermaLink="false">rooftop@2026-12-26T21:13:31Z</guid>
+      <pubDate>Sat, 26 Dec 2026 21:13:31 +0000</pubDate>
+    </item>
     <item>
       <title>NoMachine Player 10.3.10_1</title>
       <link>https://formulae.brew.sh/cask/nomachine-player</link>
@@ -675,34 +703,6 @@
       <link>https://formulae.brew.sh/cask/casement-home</link>
       <description>Remote desktop server for Casement clients — https://casement.win/</description>
       <guid isPermaLink="false">casement-home@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>CycliqPlus 4.4.3</title>
-      <link>https://formulae.brew.sh/cask/cycliqplus</link>
-      <description>Manage and export footage from Cycliq bike cameras — https://cycliq.com/pages/cycliqplus-desktop</description>
-      <guid isPermaLink="false">cycliqplus@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>Floe 0.6.1</title>
-      <link>https://formulae.brew.sh/cask/floe</link>
-      <description>Application launcher and command palette — https://www.getthaw.app/floe</description>
-      <guid isPermaLink="false">floe@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>JayJay 0.3.25</title>
-      <link>https://formulae.brew.sh/cask/jayjay</link>
-      <description>Native GUI for Jujutsu version control — https://jayjay.hewig.dev/</description>
-      <guid isPermaLink="false">jayjay@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
-    </item>
-    <item>
-      <title>OpenWorker 0.3.1</title>
-      <link>https://formulae.brew.sh/cask/openworker</link>
-      <description>AI assistant for research, writing and code review — https://openworker.com/</description>
-      <guid isPermaLink="false">openworker@2026-12-07T17:53:32Z</guid>
       <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
     </item>
   </channel>
