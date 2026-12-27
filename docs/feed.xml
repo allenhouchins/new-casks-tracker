@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 27 Dec 2026 03:27:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:21:37 +0000</lastBuildDate>
+    <item>
+      <title>Dictator 5055</title>
+      <link>https://formulae.brew.sh/cask/dictator</link>
+      <description>Telegram AI agent and dictation tool — https://macos.telegram.org/dictator/</description>
+      <guid isPermaLink="false">dictator@2026-12-27T12:21:37Z</guid>
+      <pubDate>Sun, 27 Dec 2026 12:21:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>FanBar 0.16.0</title>
+      <link>https://formulae.brew.sh/cask/fanbar</link>
+      <description>Menu bar temperature monitor and fan controller — https://getfanbar.com/</description>
+      <guid isPermaLink="false">fanbar@2026-12-27T12:21:37Z</guid>
+      <pubDate>Sun, 27 Dec 2026 12:21:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>OpenBot 0.96.7</title>
+      <link>https://formulae.brew.sh/cask/openbot</link>
+      <description>Desktop workspace for persistent AI agents — https://openbot.run/</description>
+      <guid isPermaLink="false">openbot@2026-12-27T12:21:37Z</guid>
+      <pubDate>Sun, 27 Dec 2026 12:21:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>PixivBiu 3.3.0</title>
+      <link>https://formulae.brew.sh/cask/pixivbiu-app</link>
+      <description>Pixiv artwork browser and downloader — https://biu.tls.moe/</description>
+      <guid isPermaLink="false">pixivbiu-app@2026-12-27T12:21:37Z</guid>
+      <pubDate>Sun, 27 Dec 2026 12:21:37 +0000</pubDate>
+    </item>
     <item>
       <title>GeoSpoof GPS 0.2.4</title>
       <link>https://formulae.brew.sh/cask/geospoof-gps</link>
@@ -675,34 +703,6 @@
       <link>https://formulae.brew.sh/cask/khua</link>
       <description>Video player — https://khua.app/</description>
       <guid isPermaLink="false">khua@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Little Snitch 6.6</title>
-      <link>https://formulae.brew.sh/cask/little-snitch@6</link>
-      <description>Host-based application firewall — https://www.obdev.at/products/littlesnitch/index.html</description>
-      <guid isPermaLink="false">little-snitch@6@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>MailX 0.7.1</title>
-      <link>https://formulae.brew.sh/cask/mailx</link>
-      <description>Email client — https://mailxapp.com/</description>
-      <guid isPermaLink="false">mailx@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Paperback 1.1.0</title>
-      <link>https://formulae.brew.sh/cask/paperback</link>
-      <description>Accessible ebook and document reader — https://paperback.dev/</description>
-      <guid isPermaLink="false">paperback@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Programmable Tooltip 4.1.0</title>
-      <link>https://formulae.brew.sh/cask/programmabletooltip</link>
-      <description>Tooltip with user-defined actions for text selected in any app — https://programmabletooltip.com/</description>
-      <guid isPermaLink="false">programmabletooltip@2026-12-08T17:27:27Z</guid>
       <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
     </item>
   </channel>
