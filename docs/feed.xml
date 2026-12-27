@@ -4,7 +4,21 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 26 Dec 2026 21:13:31 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:27:09 +0000</lastBuildDate>
+    <item>
+      <title>GeoSpoof GPS 0.2.4</title>
+      <link>https://formulae.brew.sh/cask/geospoof-gps</link>
+      <description>Menu bar app that sets the GPS location of a connected iPhone — https://geospoof.com/gps</description>
+      <guid isPermaLink="false">geospoof-gps@2026-12-27T03:27:09Z</guid>
+      <pubDate>Sun, 27 Dec 2026 03:27:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Magic Switch 3.5.1</title>
+      <link>https://formulae.brew.sh/cask/magic-switch</link>
+      <description>Switch Bluetooth keyboards, mice and trackpads between computers — https://github.com/MegaManSec/magic-switch</description>
+      <guid isPermaLink="false">magic-switch@2026-12-27T03:27:09Z</guid>
+      <pubDate>Sun, 27 Dec 2026 03:27:09 +0000</pubDate>
+    </item>
     <item>
       <title>Druva inSync 8.2.1,111006</title>
       <link>https://formulae.brew.sh/cask/druva-insync</link>
@@ -690,20 +704,6 @@
       <description>Tooltip with user-defined actions for text selected in any app — https://programmabletooltip.com/</description>
       <guid isPermaLink="false">programmabletooltip@2026-12-08T17:27:27Z</guid>
       <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Qoder CN 0.6.6</title>
-      <link>https://formulae.brew.sh/cask/qoder-cn</link>
-      <description>Agentic coding platform (China edition) — https://qoder.cn/</description>
-      <guid isPermaLink="false">qoder-cn@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Casement Home 1.0.11,2126</title>
-      <link>https://formulae.brew.sh/cask/casement-home</link>
-      <description>Remote desktop server for Casement clients — https://casement.win/</description>
-      <guid isPermaLink="false">casement-home@2026-12-07T17:53:32Z</guid>
-      <pubDate>Mon, 07 Dec 2026 17:53:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

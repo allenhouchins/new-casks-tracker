@@ -4043,5 +4043,21 @@
     "homepage": "https://rooftop.gg/",
     "version": "3581.0.0",
     "detected_at": "2026-12-26T21:13:31.514914573Z"
+  },
+  {
+    "token": "geospoof-gps",
+    "name": "GeoSpoof GPS",
+    "desc": "Menu bar app that sets the GPS location of a connected iPhone",
+    "homepage": "https://geospoof.com/gps",
+    "version": "0.2.4",
+    "detected_at": "2026-12-27T03:27:09.997149017Z"
+  },
+  {
+    "token": "magic-switch",
+    "name": "Magic Switch",
+    "desc": "Switch Bluetooth keyboards, mice and trackpads between computers",
+    "homepage": "https://github.com/MegaManSec/magic-switch",
+    "version": "3.5.1",
+    "detected_at": "2026-12-27T03:27:09.997149017Z"
   }
 ]
