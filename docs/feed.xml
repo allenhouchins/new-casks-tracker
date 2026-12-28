@@ -4,7 +4,21 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Mon, 28 Dec 2026 03:54:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:07:27 +0000</lastBuildDate>
+    <item>
+      <title>CapyBar 0.11.2</title>
+      <link>https://formulae.brew.sh/cask/capybar</link>
+      <description>Menu bar manager — https://github.com/stepn1k/CapyBar</description>
+      <guid isPermaLink="false">capybar@2026-12-28T15:07:27Z</guid>
+      <pubDate>Mon, 28 Dec 2026 15:07:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Egron 1.8.1</title>
+      <link>https://formulae.brew.sh/cask/egron</link>
+      <description>Firewall and network monitor — https://getegron.com/</description>
+      <guid isPermaLink="false">egron@2026-12-28T15:07:27Z</guid>
+      <pubDate>Mon, 28 Dec 2026 15:07:27 +0000</pubDate>
+    </item>
     <item>
       <title>Flectar Mail 0.1.0-beta.2</title>
       <link>https://formulae.brew.sh/cask/flectar-mail</link>
@@ -689,20 +703,6 @@
       <link>https://formulae.brew.sh/cask/ohmyshot</link>
       <description>Screen capture and recording tool — https://www.ohmyshot.org/</description>
       <guid isPermaLink="false">ohmyshot@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>OSMates 0.4.0</title>
-      <link>https://formulae.brew.sh/cask/osmates</link>
-      <description>Virtual machine manager that AI agents can control — https://osmates.com/</description>
-      <guid isPermaLink="false">osmates@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Snowhush 0.15.0</title>
-      <link>https://formulae.brew.sh/cask/snowhush</link>
-      <description>Animated weather effects on the desktop — https://snowhush.app/</description>
-      <guid isPermaLink="false">snowhush@2026-12-09T19:41:28Z</guid>
       <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
     </item>
   </channel>

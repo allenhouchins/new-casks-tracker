@@ -4115,5 +4115,21 @@
     "homepage": "https://shiyin.weibuilds.com/",
     "version": "6.4.2",
     "detected_at": "2026-12-28T03:54:44.429665788Z"
+  },
+  {
+    "token": "capybar",
+    "name": "CapyBar",
+    "desc": "Menu bar manager",
+    "homepage": "https://github.com/stepn1k/CapyBar",
+    "version": "0.11.2",
+    "detected_at": "2026-12-28T15:07:27.311350149Z"
+  },
+  {
+    "token": "egron",
+    "name": "Egron",
+    "desc": "Firewall and network monitor",
+    "homepage": "https://getegron.com/",
+    "version": "1.8.1",
+    "detected_at": "2026-12-28T15:07:27.311350149Z"
   }
 ]
