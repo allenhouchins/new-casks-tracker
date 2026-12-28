@@ -4,7 +4,28 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sun, 27 Dec 2026 21:41:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:54:44 +0000</lastBuildDate>
+    <item>
+      <title>Flectar Mail 0.1.0-beta.2</title>
+      <link>https://formulae.brew.sh/cask/flectar-mail</link>
+      <description>Email client — https://flectar.com/mail/</description>
+      <guid isPermaLink="false">flectar-mail@2026-12-28T03:54:44Z</guid>
+      <pubDate>Mon, 28 Dec 2026 03:54:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Holeberry 1.6.0</title>
+      <link>https://formulae.brew.sh/cask/holeberry</link>
+      <description>Menu bar app to monitor and control Pi-hole instances — https://github.com/pedrovieira/Holeberry</description>
+      <guid isPermaLink="false">holeberry@2026-12-28T03:54:44Z</guid>
+      <pubDate>Mon, 28 Dec 2026 03:54:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Shiyin 6.4.2</title>
+      <link>https://formulae.brew.sh/cask/shiyin</link>
+      <description>Meeting recorder and transcription tool — https://shiyin.weibuilds.com/</description>
+      <guid isPermaLink="false">shiyin@2026-12-28T03:54:44Z</guid>
+      <pubDate>Mon, 28 Dec 2026 03:54:44 +0000</pubDate>
+    </item>
     <item>
       <title>Dictator 5055</title>
       <link>https://formulae.brew.sh/cask/dictator</link>
@@ -683,27 +704,6 @@
       <description>Animated weather effects on the desktop — https://snowhush.app/</description>
       <guid isPermaLink="false">snowhush@2026-12-09T19:41:28Z</guid>
       <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Yogurt 0.3.115</title>
-      <link>https://formulae.brew.sh/cask/yogurt</link>
-      <description>Meeting recorder, transcriber and note taker — https://yogurt.so/</description>
-      <guid isPermaLink="false">yogurt@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Deck 1.4.7</title>
-      <link>https://formulae.brew.sh/cask/yuzeguitarist-deck</link>
-      <description>Clipboard manager — https://deckclip.app/</description>
-      <guid isPermaLink="false">yuzeguitarist-deck@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Khua Player 0.9.0</title>
-      <link>https://formulae.brew.sh/cask/khua</link>
-      <description>Video player — https://khua.app/</description>
-      <guid isPermaLink="false">khua@2026-12-08T17:27:27Z</guid>
-      <pubDate>Tue, 08 Dec 2026 17:27:27 +0000</pubDate>
     </item>
   </channel>
 </rss>

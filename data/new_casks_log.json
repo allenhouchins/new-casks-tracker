@@ -4091,5 +4091,29 @@
     "homepage": "https://biu.tls.moe/",
     "version": "3.3.0",
     "detected_at": "2026-12-27T12:21:37.207293467Z"
+  },
+  {
+    "token": "flectar-mail",
+    "name": "Flectar Mail",
+    "desc": "Email client",
+    "homepage": "https://flectar.com/mail/",
+    "version": "0.1.0-beta.2",
+    "detected_at": "2026-12-28T03:54:44.429665788Z"
+  },
+  {
+    "token": "holeberry",
+    "name": "Holeberry",
+    "desc": "Menu bar app to monitor and control Pi-hole instances",
+    "homepage": "https://github.com/pedrovieira/Holeberry",
+    "version": "1.6.0",
+    "detected_at": "2026-12-28T03:54:44.429665788Z"
+  },
+  {
+    "token": "shiyin",
+    "name": "Shiyin",
+    "desc": "Meeting recorder and transcription tool",
+    "homepage": "https://shiyin.weibuilds.com/",
+    "version": "6.4.2",
+    "detected_at": "2026-12-28T03:54:44.429665788Z"
   }
 ]
