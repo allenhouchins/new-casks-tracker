@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:22:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:13:40 +0000</lastBuildDate>
+    <item>
+      <title>Longbridge Pro 1.4.1,ba8745c</title>
+      <link>https://formulae.brew.sh/cask/longbridge</link>
+      <description>Stock trading platform — https://longbridge.com/desktop</description>
+      <guid isPermaLink="false">longbridge@2026-12-29T14:13:40Z</guid>
+      <pubDate>Tue, 29 Dec 2026 14:13:40 +0000</pubDate>
+    </item>
     <item>
       <title>CapyBar 0.11.2</title>
       <link>https://formulae.brew.sh/cask/capybar</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/etcher</link>
       <description>Tool to flash OS images to SD cards &amp; USB drives — https://balena.io/etcher</description>
       <guid isPermaLink="false">etcher@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>OhMyShot 0.9.0</title>
-      <link>https://formulae.brew.sh/cask/ohmyshot</link>
-      <description>Screen capture and recording tool — https://www.ohmyshot.org/</description>
-      <guid isPermaLink="false">ohmyshot@2026-12-09T19:41:28Z</guid>
       <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
     </item>
   </channel>

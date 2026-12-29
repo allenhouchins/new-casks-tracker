@@ -4131,5 +4131,13 @@
     "homepage": "https://getegron.com/",
     "version": "1.8.1",
     "detected_at": "2026-12-28T15:07:27.311350149Z"
+  },
+  {
+    "token": "longbridge",
+    "name": "Longbridge Pro",
+    "desc": "Stock trading platform",
+    "homepage": "https://longbridge.com/desktop",
+    "version": "1.4.1,ba8745c",
+    "detected_at": "2026-12-29T14:13:40.502531275Z"
   }
 ]
