@@ -4,7 +4,42 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Tue, 29 Dec 2026 22:56:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:10:08 +0000</lastBuildDate>
+    <item>
+      <title>ElevenAI 1.1.7</title>
+      <link>https://formulae.brew.sh/cask/elevenai</link>
+      <description>Meeting transcription and dictation tool — https://elevenlabs.io/elevenai</description>
+      <guid isPermaLink="false">elevenai@2026-12-30T04:10:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 04:10:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Elyx 1.0.3,d94a5338-2b18-4a8e-ad75-e986204b0d57</title>
+      <link>https://formulae.brew.sh/cask/elyx</link>
+      <description>Design tool for user interfaces — https://elyx.design/</description>
+      <guid isPermaLink="false">elyx@2026-12-30T04:10:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 04:10:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kurlo 3.4.0</title>
+      <link>https://formulae.brew.sh/cask/kurlo</link>
+      <description>API client — https://kurlo.dev/</description>
+      <guid isPermaLink="false">kurlo@2026-12-30T04:10:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 04:10:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>MyXterm 1.0.1</title>
+      <link>https://formulae.brew.sh/cask/myxterm</link>
+      <description>Terminal and remote desktop client — https://myxterm.org/</description>
+      <guid isPermaLink="false">myxterm@2026-12-30T04:10:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 04:10:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>SpaceEye 3.0.2</title>
+      <link>https://formulae.brew.sh/cask/spaceeye</link>
+      <description>Live satellite imagery of Earth as desktop wallpaper — https://spaceeye.app/</description>
+      <guid isPermaLink="false">spaceeye@2026-12-30T04:10:08Z</guid>
+      <pubDate>Wed, 30 Dec 2026 04:10:08 +0000</pubDate>
+    </item>
     <item>
       <title>Longbridge Pro 1.4.1,ba8745c</title>
       <link>https://formulae.brew.sh/cask/longbridge</link>
@@ -669,41 +704,6 @@
       <description>Collaborative writing tool — https://ellipsus.com/</description>
       <guid isPermaLink="false">ellipsus@2026-12-11T08:44:21Z</guid>
       <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Hark 0.1.27</title>
-      <link>https://formulae.brew.sh/cask/hark</link>
-      <description>AI assistant — https://hark.com/mac</description>
-      <guid isPermaLink="false">hark@2026-12-11T08:44:21Z</guid>
-      <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Punkto 0.1.1</title>
-      <link>https://formulae.brew.sh/cask/punkto</link>
-      <description>Menu bar item hider — https://www.getthaw.app/punkto</description>
-      <guid isPermaLink="false">punkto@2026-12-11T08:44:21Z</guid>
-      <pubDate>Fri, 11 Dec 2026 08:44:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Capy 0.11.1</title>
-      <link>https://formulae.brew.sh/cask/capy</link>
-      <description>Desktop app for coding agents — https://capy.ai/</description>
-      <guid isPermaLink="false">capy@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cmdr 0.63.0</title>
-      <link>https://formulae.brew.sh/cask/cmdr</link>
-      <description>Two-pane file manager — https://getcmdr.com/</description>
-      <guid isPermaLink="false">cmdr@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Etcher 2.1.12</title>
-      <link>https://formulae.brew.sh/cask/etcher</link>
-      <description>Tool to flash OS images to SD cards &amp; USB drives — https://balena.io/etcher</description>
-      <guid isPermaLink="false">etcher@2026-12-09T19:41:28Z</guid>
-      <pubDate>Wed, 09 Dec 2026 19:41:28 +0000</pubDate>
     </item>
   </channel>
 </rss>

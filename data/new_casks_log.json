@@ -4139,5 +4139,45 @@
     "homepage": "https://longbridge.com/desktop",
     "version": "1.4.1,ba8745c",
     "detected_at": "2026-12-29T14:13:40.502531275Z"
+  },
+  {
+    "token": "elevenai",
+    "name": "ElevenAI",
+    "desc": "Meeting transcription and dictation tool",
+    "homepage": "https://elevenlabs.io/elevenai",
+    "version": "1.1.7",
+    "detected_at": "2026-12-30T04:10:08.666286615Z"
+  },
+  {
+    "token": "elyx",
+    "name": "Elyx",
+    "desc": "Design tool for user interfaces",
+    "homepage": "https://elyx.design/",
+    "version": "1.0.3,d94a5338-2b18-4a8e-ad75-e986204b0d57",
+    "detected_at": "2026-12-30T04:10:08.666286615Z"
+  },
+  {
+    "token": "kurlo",
+    "name": "Kurlo",
+    "desc": "API client",
+    "homepage": "https://kurlo.dev/",
+    "version": "3.4.0",
+    "detected_at": "2026-12-30T04:10:08.666286615Z"
+  },
+  {
+    "token": "myxterm",
+    "name": "MyXterm",
+    "desc": "Terminal and remote desktop client",
+    "homepage": "https://myxterm.org/",
+    "version": "1.0.1",
+    "detected_at": "2026-12-30T04:10:08.666286615Z"
+  },
+  {
+    "token": "spaceeye",
+    "name": "SpaceEye",
+    "desc": "Live satellite imagery of Earth as desktop wallpaper",
+    "homepage": "https://spaceeye.app/",
+    "version": "3.0.2",
+    "detected_at": "2026-12-30T04:10:08.666286615Z"
   }
 ]
