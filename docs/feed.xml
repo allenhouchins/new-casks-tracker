@@ -4,7 +4,14 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:11:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:00:05 +0000</lastBuildDate>
+    <item>
+      <title>Orca 1.4.329</title>
+      <link>https://formulae.brew.sh/cask/stablyai-orca</link>
+      <description>IDE for AI coding agents — https://orca.dev/</description>
+      <guid isPermaLink="false">stablyai-orca@2027-01-01T23:00:05Z</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:05 +0000</pubDate>
+    </item>
     <item>
       <title>Quiver Launcher 4.4.1</title>
       <link>https://formulae.brew.sh/cask/quiver</link>
@@ -696,13 +703,6 @@
       <link>https://formulae.brew.sh/cask/lutris</link>
       <description>Video game manager and launcher — https://lutris.net/</description>
       <guid isPermaLink="false">lutris@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>RunCat Neo 1.2.0</title>
-      <link>https://formulae.brew.sh/cask/runcat-neo</link>
-      <description>Menu bar system monitor using a running cat animation — https://runcat-dev.github.io/RunCatNeo/</description>
-      <guid isPermaLink="false">runcat-neo@2026-12-13T10:49:04Z</guid>
       <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
     </item>
   </channel>

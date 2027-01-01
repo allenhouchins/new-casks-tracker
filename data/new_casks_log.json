@@ -4219,5 +4219,13 @@
     "homepage": "https://tart.run/",
     "version": "2.43.0",
     "detected_at": "2027-01-01T14:11:04.407997009Z"
+  },
+  {
+    "token": "stablyai-orca",
+    "name": "Orca",
+    "desc": "IDE for AI coding agents",
+    "homepage": "https://orca.dev/",
+    "version": "1.4.329",
+    "detected_at": "2027-01-01T23:00:05.990780265Z"
   }
 ]
