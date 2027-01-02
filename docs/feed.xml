@@ -4,7 +4,35 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Fri, 01 Jan 2027 23:00:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:03:31 +0000</lastBuildDate>
+    <item>
+      <title>High-D 2027.1.0</title>
+      <link>https://formulae.brew.sh/cask/high-d</link>
+      <description>Interactive analysis of multivariate data with parallel coordinates — https://www.high-d.com/</description>
+      <guid isPermaLink="false">high-d@2027-01-02T04:03:31Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Meeting Transcriber 0.12.0</title>
+      <link>https://formulae.brew.sh/cask/meetingtranscriber</link>
+      <description>On-device meeting recorder and transcriber — https://meetingtranscriber.app/</description>
+      <guid isPermaLink="false">meetingtranscriber@2027-01-02T04:03:31Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pixeval 5.1.1</title>
+      <link>https://formulae.brew.sh/cask/pixeval</link>
+      <description>Pixiv client — https://github.com/Pixeval/Pixeval</description>
+      <guid isPermaLink="false">pixeval@2027-01-02T04:03:31Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>TreeMap 2027.1.0</title>
+      <link>https://formulae.brew.sh/cask/treemap</link>
+      <description>Interactive visualisation of hierarchical data as treemaps — https://www.treemap.com/</description>
+      <guid isPermaLink="false">treemap@2027-01-02T04:03:31Z</guid>
+      <pubDate>Sat, 02 Jan 2027 04:03:31 +0000</pubDate>
+    </item>
     <item>
       <title>Orca 1.4.329</title>
       <link>https://formulae.brew.sh/cask/stablyai-orca</link>
@@ -675,34 +703,6 @@
       <link>https://formulae.brew.sh/cask/ego-lite</link>
       <description>Browser for AI agents to run web automation — https://lite.ego.app/</description>
       <guid isPermaLink="false">ego-lite@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Google Workspace CLI latest</title>
-      <link>https://formulae.brew.sh/cask/gwscli</link>
-      <description>Command-line interface for Google Workspace — https://developers.google.com/workspace/guides/workspace-cli</description>
-      <guid isPermaLink="false">gwscli@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Kubetail 0.1.1</title>
-      <link>https://formulae.brew.sh/cask/kubetail-app</link>
-      <description>AI-first monitoring and troubleshooting app for Kubernetes — https://www.kubetail.com/</description>
-      <guid isPermaLink="false">kubetail-app@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Loomfy 2.0.1</title>
-      <link>https://formulae.brew.sh/cask/loomfy</link>
-      <description>On-device meeting transcription and AI summaries — https://loomfy.ai/</description>
-      <guid isPermaLink="false">loomfy@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Lutris 0.5.23</title>
-      <link>https://formulae.brew.sh/cask/lutris</link>
-      <description>Video game manager and launcher — https://lutris.net/</description>
-      <guid isPermaLink="false">lutris@2026-12-13T10:49:04Z</guid>
       <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
     </item>
   </channel>
