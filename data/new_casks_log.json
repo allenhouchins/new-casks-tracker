@@ -4259,5 +4259,53 @@
     "homepage": "https://www.treemap.com/",
     "version": "2027.1.0",
     "detected_at": "2027-01-02T04:03:31.55527667Z"
+  },
+  {
+    "token": "115life",
+    "name": "115 Life",
+    "desc": "Client for the 115 cloud storage service",
+    "homepage": "https://115.com/product_cloud?service=pc",
+    "version": "37.3.3",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
+  },
+  {
+    "token": "115wangpan",
+    "name": "115wangpan",
+    "desc": "Client for the 115 cloud storage service",
+    "homepage": "https://115.com/product_wangpan",
+    "version": "1.1.1",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
+  },
+  {
+    "token": "cursor-origin",
+    "name": "Cursor Origin",
+    "desc": "Command-line interface for Cursor's Git forge",
+    "homepage": "https://cursor.com/origin",
+    "version": "2026.12.10-14-21-52-3332ebe",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
+  },
+  {
+    "token": "qingjian",
+    "name": "Qingjian",
+    "desc": "Multilingual input method",
+    "homepage": "https://qingjian.app/",
+    "version": "0.4.2",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
+  },
+  {
+    "token": "surveyvisualizer",
+    "name": "SurveyVisualizer",
+    "desc": "Visualisation of customer and employee survey results",
+    "homepage": "https://www.surveyvisualizer.com/",
+    "version": "2027.1.0",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
+  },
+  {
+    "token": "unifi-os-server",
+    "name": "UniFi OS Server",
+    "desc": "Self-hosted server for managing UniFi networks and devices",
+    "homepage": "https://ui.com/download/software/unifi-os-server",
+    "version": "6.0.27,c57bace5-ec27-58f0-8423-6483ccc0f8d7,81f2",
+    "detected_at": "2027-01-02T12:48:03.770977332Z"
   }
 ]

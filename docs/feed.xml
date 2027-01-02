@@ -4,7 +4,49 @@
     <title>New Homebrew Casks</title>
     <link>https://allenhouchins.github.io/new-casks-tracker/</link>
     <description>Newly added Homebrew casks, checked every 6 hours</description>
-    <lastBuildDate>Sat, 02 Jan 2027 04:03:31 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:48:03 +0000</lastBuildDate>
+    <item>
+      <title>115 Life 37.3.3</title>
+      <link>https://formulae.brew.sh/cask/115life</link>
+      <description>Client for the 115 cloud storage service — https://115.com/product_cloud?service=pc</description>
+      <guid isPermaLink="false">115life@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>115wangpan 1.1.1</title>
+      <link>https://formulae.brew.sh/cask/115wangpan</link>
+      <description>Client for the 115 cloud storage service — https://115.com/product_wangpan</description>
+      <guid isPermaLink="false">115wangpan@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cursor Origin 2026.12.10-14-21-52-3332ebe</title>
+      <link>https://formulae.brew.sh/cask/cursor-origin</link>
+      <description>Command-line interface for Cursor&#39;s Git forge — https://cursor.com/origin</description>
+      <guid isPermaLink="false">cursor-origin@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Qingjian 0.4.2</title>
+      <link>https://formulae.brew.sh/cask/qingjian</link>
+      <description>Multilingual input method — https://qingjian.app/</description>
+      <guid isPermaLink="false">qingjian@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>SurveyVisualizer 2027.1.0</title>
+      <link>https://formulae.brew.sh/cask/surveyvisualizer</link>
+      <description>Visualisation of customer and employee survey results — https://www.surveyvisualizer.com/</description>
+      <guid isPermaLink="false">surveyvisualizer@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>UniFi OS Server 6.0.27,c57bace5-ec27-58f0-8423-6483ccc0f8d7,81f2</title>
+      <link>https://formulae.brew.sh/cask/unifi-os-server</link>
+      <description>Self-hosted server for managing UniFi networks and devices — https://ui.com/download/software/unifi-os-server</description>
+      <guid isPermaLink="false">unifi-os-server@2027-01-02T12:48:03Z</guid>
+      <pubDate>Sat, 02 Jan 2027 12:48:03 +0000</pubDate>
+    </item>
     <item>
       <title>High-D 2027.1.0</title>
       <link>https://formulae.brew.sh/cask/high-d</link>
@@ -662,48 +704,6 @@
       <description>Sans serif typeface for Thai and Latin — https://github.com/google/fonts/tree/main/ofl/googlesansthailoopless</description>
       <guid isPermaLink="false">font-google-sans-thai-loopless@2026-12-14T02:55:40Z</guid>
       <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Metropolitan Line latest</title>
-      <link>https://formulae.brew.sh/cask/font-metropolitan-line</link>
-      <description>Sans serif typeface — https://github.com/googlefonts/metropolitan-line</description>
-      <guid isPermaLink="false">font-metropolitan-line@2026-12-14T02:55:40Z</guid>
-      <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sistype latest</title>
-      <link>https://formulae.brew.sh/cask/font-sistype</link>
-      <description>Sans serif typeface by Florencia Sisti — https://github.com/googlefonts/sistype</description>
-      <guid isPermaLink="false">font-sistype@2026-12-14T02:55:40Z</guid>
-      <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>ProtonPlus 0.6.10</title>
-      <link>https://formulae.brew.sh/cask/protonplus</link>
-      <description>Compatibility tool manager for Linux gaming — https://protonplus.vysp3r.com/</description>
-      <guid isPermaLink="false">protonplus@2026-12-14T02:55:40Z</guid>
-      <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>RSCode 1.150.0.1</title>
-      <link>https://formulae.brew.sh/cask/rscode</link>
-      <description>Code editor — https://rscode.app/</description>
-      <guid isPermaLink="false">rscode@2026-12-14T02:55:40Z</guid>
-      <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Snug 2.16.3</title>
-      <link>https://formulae.brew.sh/cask/snug</link>
-      <description>Virtual display manager for remote desktop from phones and tablets — https://github.com/zephyr4123/snug</description>
-      <guid isPermaLink="false">snug@2026-12-14T02:55:40Z</guid>
-      <pubDate>Mon, 14 Dec 2026 02:55:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>ego lite 0.6.5.30</title>
-      <link>https://formulae.brew.sh/cask/ego-lite</link>
-      <description>Browser for AI agents to run web automation — https://lite.ego.app/</description>
-      <guid isPermaLink="false">ego-lite@2026-12-13T10:49:04Z</guid>
-      <pubDate>Sun, 13 Dec 2026 10:49:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
